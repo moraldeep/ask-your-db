@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "s_001",
+    "tier": "T1",
+    "question": "List the first name, last name, and email of all customers from Germany.",
+    "gold_sql": "SELECT FirstName, LastName, Email FROM Customer WHERE Country = 'Germany';",
+    "expected_result": [
+      {
+        "FirstName": "Leonie",
+        "LastName": "Köhler",
+        "Email": "leonekohler@surfeu.de"
+      },
+      {
+        "FirstName": "Hannah",
+        "LastName": "Schneider",
+        "Email": "hannah.schneider@yahoo.de"
+      },
+      {
+        "FirstName": "Fynn",
+        "LastName": "Zimmermann",
+        "Email": "fzimmermann@yahoo.de"
+      },
+      {
+        "FirstName": "Niklas",
+        "LastName": "Schröder",
+        "Email": "nschroder@surfeu.de"
+      }
+    ]
+  },
+  {
+    "id": "s_002",
+    "tier": "T1",
+    "question": "List the first name, last name, and email of all customers from Canada.",
+    "gold_sql": "SELECT FirstName, LastName, Email FROM Customer WHERE Country = 'Canada';",
+    "expected_result": [
+      {
+        "FirstName": "François",
+        "LastName": "Tremblay",
+        "Email": "ftremblay@gmail.com"
+      },
+      {
+        "FirstName": "Mark",
+        "LastName": "Philips",
+        "Email": "mphilips12@shaw.ca"
+      },
+      {
+        "FirstName": "Jennifer",
+        "LastName": "Peterson",
+        "Email": "jenniferp@rogers.ca"
+      },
+      {
+        "FirstName": "Robert",
+        "LastName": "Brown",
+        "Email": "robbrown@shaw.ca"
+      },
+      {
+        "FirstName": "Edward",
+        "LastName": "Francis",
+        "Email": "edfrancis@yachoo.ca"
+      },
+      {
+        "FirstName": "Martha",
+        "LastName": "Silk",
+        "Email": "marthasilk@gmail.com"
+      },
+      {
+        "FirstName": "Aaron",
+        "LastName": "Mitchell",
+        "Email": "aaronmitchell@yahoo.ca"
+      },
+      {
+        "FirstName": "Ellie",
+        "LastName": "Sullivan",
+        "Email": "ellie.sullivan@shaw.ca"
+      }
+    ]
+  },
+  {
+    "id": "s_003",
+    "tier": "T1",
+    "question": "List the names of tracks longer than 400 seconds.",
+    "gold_sql": "SELECT Name FROM Track WHERE Milliseconds > 400000;",
+    "expected_result": [
+      {
+        "Name": "You Oughta Know (Alternate)"
+      },
+      {
+        "Name": "Master Of Puppets"
+      },
+      {
+        "Name": "Snoopy's search-Red baron"
+      },
+      {
+        "Name": "Stratus"
+      },
+      {
+        "Name": "No More Tears"
+      },
+      {
+        "Name": "Snowblind"
+      },
+      {
+        "Name": "Sleeping Village"
+      },
+      {
+        "Name": "Wheels Of Confusion / The Straightener"
+      },
+      {
+        "Name": "Book Of Thel"
+      },
+      {
+        "Name": "Jerusalem"
+      },
+      {
+        "Name": "The Alchemist"
+      },
+      {
+        "Name": "Stone Crazy"
+      },
+      {
+        "Name": "Talkin' 'Bout Women Obviously"
+      },
+      {
+        "Name": "Terra"
+      },
+      {
+        "Name": "Sozinho (Hitmakers Classic Mix)"
+      },
+      {
+        "Name": "Computadores Fazem Arte"
+      },
+      {
+        "Name": "Dazed and Confused"
+      },
+      {
+        "Name": "You Shook Me(2)"
+      },
+      {
+        "Name": "How Many More Times"
+      },
+      {
+        "Name": "Advance Romance"
+      },
+      {
+        "Name": "Loverman"
+      },
+      {
+        "Name": "Mercyful Fate"
+      },
+      {
+        "Name": "Tuesday's Gone"
+      },
+      {
+        "Name": "River Song"
+      },
+      {
+        "Name": "Voce Nao Entende Nada - Cotidiano"
+      },
+      {
+        "Name": "Terra"
+      },
+      {
+        "Name": "A E O Z"
+      },
+      {
+        "Name": "Burn"
+      },
+      {
+        "Name": "Mistreated"
+      },
+      {
+        "Name": "Smoke On The Water"
+      },
+      {
+        "Name": "You Fool No One"
+      },
+      {
+        "Name": "In My Time Of Dying"
+      },
+      {
+        "Name": "Kashmir"
+      },
+      {
+        "Name": "The Calling"
+      },
+      {
+        "Name": "Walkin'"
+      },
+      {
+        "Name": "Bye Bye Blackbird"
+      },
+      {
+        "Name": "So What"
+      },
+      {
+        "Name": "Someday My Prince Will Come"
+      },
+      {
+        "Name": "My Funny Valentine (Live)"
+      },
+      {
+        "Name": "Nefertiti"
+      },
+      {
+        "Name": "Petits Machins (Little Stuff)"
+      },
+      {
+        "Name": "Miles Runs The Voodoo Down"
+      },
+      {
+        "Name": "Space Truckin'"
+      },
+      {
+        "Name": "Going Down / Highway Star"
+      },
+      {
+        "Name": "Mistreated (Alternate Version)"
+      },
+      {
+        "Name": "You Fool No One (Alternate Version)"
+      },
+      {
+        "Name": "Samba Da Bênção"
+      },
+      {
+        "Name": "I Heard It Through The Grapevine"
+      },
+      {
+        "Name": "Child In Time"
+      },
+      {
+        "Name": "Flight Of The Rat"
+      },
+      {
+        "Name": "Hard Lovin' Man"
+      },
+      {
+        "Name": "No No No"
+      },
+      {
+        "Name": "Fools"
+      },
+      {
+        "Name": "Knocking At Your Back Door"
+      },
+      {
+        "Name": "Child In Time (Son Of Aleric - Instrumental)"
+      },
+      {
+        "Name": "Smoke On The Water"
+      },
+      {
+        "Name": "Lazy"
+      },
+      {
+        "Name": "Sometimes I Feel Like Screaming"
+      },
+      {
+        "Name": "Otay"
+      },
+      {
+        "Name": "Outbreak"
+      },
+      {
+        "Name": "Layla"
+      },
+      {
+        "Name": "Old Love"
+      },
+      {
+        "Name": "The Real Thing"
+      },
+      {
+        "Name": "War Pigs"
+      },
+      {
+        "Name": "Come Back"
+      },
+      {
+        "Name": "Whistle Stop"
+      },
+      {
+        "Name": "Jesus Of Suburbia / City Of The Damned / I Don't Care / Dearly Beloved / Tales Of Another Broken Home"
+      },
+      {
+        "Name": "Homecoming / The Death Of St. Jimmy / East 12th St. / Nobody Likes You / Rock And Roll Girlfriend / We're Coming Home Again"
+      },
+      {
+        "Name": "Paradise City"
+      },
+      {
+        "Name": "November Rain"
+      },
+      {
+        "Name": "Coma"
+      },
+      {
+        "Name": "Civil War"
+      },
+      {
+        "Name": "Breakdown"
+      },
+      {
+        "Name": "Locomotive"
+      },
+      {
+        "Name": "Estranged"
+      },
+      {
+        "Name": "She Wears Black"
+      },
+      {
+        "Name": "These Colours Don't Run"
+      },
+      {
+        "Name": "Brighter Than a Thousand Suns"
+      },
+      {
+        "Name": "The Longest Day"
+      },
+      {
+        "Name": "The Reincarnation of Benjamin Breeg"
+      },
+      {
+        "Name": "For the Greater Good of God"
+      },
+      {
+        "Name": "Lord of Light"
+      },
+      {
+        "Name": "The Legacy"
+      },
+      {
+        "Name": "Hallowed Be Thy Name (Live) [Non Album Bonus Track]"
+      },
+      {
+        "Name": "Hallowed Be Thy Name"
+      },
+      {
+        "Name": "Afraid To Shoot Strangers"
+      },
+      {
+        "Name": "Heaven Can Wait"
+      },
+      {
+        "Name": "Fear Of The Dark"
+      },
+      {
+        "Name": "Ghost Of The Navigator"
+      },
+      {
+        "Name": "Blood Brothers"
+      },
+      {
+        "Name": "Dream Of Mirrors"
+      },
+      {
+        "Name": "The Nomad"
+      },
+      {
+        "Name": "The Thin Line Between Love & Hate"
+      },
+      {
+        "Name": "No More Lies"
+      },
+      {
+        "Name": "Dance Of Death"
+      },
+      {
+        "Name": "Paschendale"
+      },
+      {
+        "Name": "Journeyman"
+      },
+      {
+        "Name": "Afraid To Shoot Strangers"
+      },
+      {
+        "Name": "Fear Of The Dark"
+      },
+      {
+        "Name": "05 - Phantom of the Opera"
+      },
+      {
+        "Name": "Rime Of The Ancient Mariner"
+      },
+      {
+        "Name": "Powerslave"
+      },
+      {
+        "Name": "Hallowed Be Thy Name"
+      },
+      {
+        "Name": "Phantom Of The Opera"
+      },
+      {
+        "Name": "The Evil That Men Do"
+      },
+      {
+        "Name": "Afraid To Shoot Strangers"
+      },
+      {
+        "Name": "Fear Of The Dark"
+      },
+      {
+        "Name": "Heaven Can Wait"
+      },
+      {
+        "Name": "Iron Maiden"
+      },
+      {
+        "Name": "Hallowed Be Thy Name"
+      },
+      {
+        "Name": "Running Free"
+      },
+      {
+        "Name": "Revelations"
+      },
+      {
+        "Name": "To Tame A Land"
+      },
+      {
+        "Name": "Powerslave"
+      },
+      {
+        "Name": "Rime of the Ancient Mariner"
+      },
+      {
+        "Name": "Ghost Of The Navigator"
+      },
+      {
+        "Name": "Blood Brothers"
+      },
+      {
+        "Name": "Sign Of The Cross"
+      },
+      {
+        "Name": "Dream Of Mirrors"
+      },
+      {
+        "Name": "The Clansman"
+      },
+      {
+        "Name": "Fear Of The Dark"
+      },
+      {
+        "Name": "Hallowed Be Thy Name"
+      },
+      {
+        "Name": "Seventh Son of a Seventh Son"
+      },
+      {
+        "Name": "Caught Somewhere in Time"
+      },
+      {
+        "Name": "Heaven Can Wait"
+      },
+      {
+        "Name": "Alexander the Great"
+      },
+      {
+        "Name": "Hallowed Be Thy Name"
+      },
+      {
+        "Name": "Sign Of The Cross"
+      },
+      {
+        "Name": "Fortunes Of War"
+      },
+      {
+        "Name": "The Unbeliever"
+      },
+      {
+        "Name": "The Angel And The Gambler"
+      },
+      {
+        "Name": "The Clansman"
+      },
+      {
+        "Name": "The Educated Fool"
+      },
+      {
+        "Name": "Don't Look To The Eyes Of A Stranger"
+      },
+      {
+        "Name": "Blow Your Mind"
+      },
+      {
+        "Name": "Revolution 1993"
+      },
+      {
+        "Name": "Just Another Story"
+      },
+      {
+        "Name": "Scam"
+      },
+      {
+        "Name": "Third Stone From The Sun"
+      },
+      {
+        "Name": "País Tropical"
+      },
+      {
+        "Name": "Victim Of Change (Live)"
+      },
+      {
+        "Name": "Since I've Been Loving You"
+      },
+      {
+        "Name": "Dazed And Confused"
+      },
+      {
+        "Name": "Stairway To Heaven"
+      },
+      {
+        "Name": "Whole Lotta Love (Medley)"
+      },
+      {
+        "Name": "The Rain Song"
+      },
+      {
+        "Name": "No Quarter"
+      },
+      {
+        "Name": "In The Evening"
+      },
+      {
+        "Name": "Carouselambra"
+      },
+      {
+        "Name": "Stairway To Heaven"
+      },
+      {
+        "Name": "When The Levee Breaks"
+      },
+      {
+        "Name": "Babe I'm Gonna Leave You"
+      },
+      {
+        "Name": "How Many More Times"
+      },
+      {
+        "Name": "Since I've Been Loving You"
+      },
+      {
+        "Name": "In The Light"
+      },
+      {
+        "Name": "Achilles Last Stand"
+      },
+      {
+        "Name": "Tea For One"
+      },
+      {
+        "Name": "Rain Song"
+      },
+      {
+        "Name": "Dazed And Confused"
+      },
+      {
+        "Name": "No Quarter"
+      },
+      {
+        "Name": "Stairway To Heaven"
+      },
+      {
+        "Name": "Moby Dick"
+      },
+      {
+        "Name": "Whole Lotta Love"
+      },
+      {
+        "Name": "Faroeste Caboclo"
+      },
+      {
+        "Name": "Blind Curve: Vocal Under A Bloodlight / Passing Strangers / Mylo / Perimeter Walk / Threshold"
+      },
+      {
+        "Name": "Down by the Sea"
+      },
+      {
+        "Name": "Wherever I May Roam"
+      },
+      {
+        "Name": "My Friend Of Misery"
+      },
+      {
+        "Name": "The Small Hours"
+      },
+      {
+        "Name": "Am I Evil?"
+      },
+      {
+        "Name": "The Four Horsemen"
+      },
+      {
+        "Name": "Seek & Destroy"
+      },
+      {
+        "Name": "Bleeding Me"
+      },
+      {
+        "Name": "The Outlaw Torn"
+      },
+      {
+        "Name": "Master Of Puppets"
+      },
+      {
+        "Name": "Disposable Heroes"
+      },
+      {
+        "Name": "Orion"
+      },
+      {
+        "Name": "Where The Wild Things Are"
+      },
+      {
+        "Name": "Low Man's Lyric"
+      },
+      {
+        "Name": "Fixxxer"
+      },
+      {
+        "Name": "Fade To Black"
+      },
+      {
+        "Name": "The Call Of Ktulu"
+      },
+      {
+        "Name": "St. Anger"
+      },
+      {
+        "Name": "Some Kind Of Monster"
+      },
+      {
+        "Name": "Invisible Kid"
+      },
+      {
+        "Name": "Shoot Me Again"
+      },
+      {
+        "Name": "The Unnamed Feeling"
+      },
+      {
+        "Name": "All Within My Hands"
+      },
+      {
+        "Name": "Blackened"
+      },
+      {
+        "Name": "...And Justice For All"
+      },
+      {
+        "Name": "One"
+      },
+      {
+        "Name": "The Frayed Ends Of Sanity"
+      },
+      {
+        "Name": "To Live Is To Die"
+      },
+      {
+        "Name": "Norwegian Wood"
+      },
+      {
+        "Name": "No More Tears"
+      },
+      {
+        "Name": "Steal Away (The Night)"
+      },
+      {
+        "Name": "Suicide Solution (With Guitar Solo)"
+      },
+      {
+        "Name": "Blue Train"
+      },
+      {
+        "Name": "Phantom Of The Opera"
+      },
+      {
+        "Name": "Daughter"
+      },
+      {
+        "Name": "Black"
+      },
+      {
+        "Name": "Inside Job"
+      },
+      {
+        "Name": "Release"
+      },
+      {
+        "Name": "Time"
+      },
+      {
+        "Name": "Us And Them"
+      },
+      {
+        "Name": "Se Liga"
+      },
+      {
+        "Name": "Leave"
+      },
+      {
+        "Name": "Sir Psycho Sexy"
+      },
+      {
+        "Name": "Xanadu"
+      },
+      {
+        "Name": "By-Tor And The Snow Dog"
+      },
+      {
+        "Name": "La Villa Strangiato"
+      },
+      {
+        "Name": "Jingo"
+      },
+      {
+        "Name": "El Corazon Manda"
+      },
+      {
+        "Name": "La Puesta Del Sol"
+      },
+      {
+        "Name": "Fried Neckbones And Home Fries"
+      },
+      {
+        "Name": "Santana Jam"
+      },
+      {
+        "Name": "Evil Ways"
+      },
+      {
+        "Name": "We've Got To Get Together/Jingo"
+      },
+      {
+        "Name": "Just Ain't Good Enough"
+      },
+      {
+        "Name": "Funky Piano"
+      },
+      {
+        "Name": "The Way You Do To Mer"
+      },
+      {
+        "Name": "Aeroplane Flies High"
+      },
+      {
+        "Name": "Riviera Paradise"
+      },
+      {
+        "Name": "Where The River Goes"
+      },
+      {
+        "Name": "The Sun Road"
+      },
+      {
+        "Name": "Dark Corners"
+      },
+      {
+        "Name": "Duende"
+      },
+      {
+        "Name": "Black Light Syndrome"
+      },
+      {
+        "Name": "Falling in Circles"
+      },
+      {
+        "Name": "Book of Hours"
+      },
+      {
+        "Name": "Chaos-Control"
+      },
+      {
+        "Name": "Wiser Time"
+      },
+      {
+        "Name": "Girl From A Pawnshop"
+      },
+      {
+        "Name": "Title Song"
+      },
+      {
+        "Name": "Light My Fire"
+      },
+      {
+        "Name": "The End"
+      },
+      {
+        "Name": "Out Of Control"
+      },
+      {
+        "Name": "Won't Get Fooled Again (Full Length Version)"
+      },
+      {
+        "Name": "Battlestar Galactica: The Story So Far"
+      },
+      {
+        "Name": "Occupation / Precipice"
+      },
+      {
+        "Name": "Exodus, Pt. 1"
+      },
+      {
+        "Name": "Exodus, Pt. 2"
+      },
+      {
+        "Name": "Collaborators"
+      },
+      {
+        "Name": "Torn"
+      },
+      {
+        "Name": "A Measure of Salvation"
+      },
+      {
+        "Name": "Hero"
+      },
+      {
+        "Name": "Unfinished Business"
+      },
+      {
+        "Name": "The Passage"
+      },
+      {
+        "Name": "The Eye of Jupiter"
+      },
+      {
+        "Name": "Rapture"
+      },
+      {
+        "Name": "Taking a Break from All Your Worries"
+      },
+      {
+        "Name": "The Woman King"
+      },
+      {
+        "Name": "A Day In the Life"
+      },
+      {
+        "Name": "Dirty Hands"
+      },
+      {
+        "Name": "Maelstrom"
+      },
+      {
+        "Name": "The Son Also Rises"
+      },
+      {
+        "Name": "Crossroads, Pt. 1"
+      },
+      {
+        "Name": "Crossroads, Pt. 2"
+      },
+      {
+        "Name": "Genesis"
+      },
+      {
+        "Name": "Don't Look Back"
+      },
+      {
+        "Name": "One Giant Leap"
+      },
+      {
+        "Name": "Collision"
+      },
+      {
+        "Name": "Hiros"
+      },
+      {
+        "Name": "Better Halves"
+      },
+      {
+        "Name": "Nothing to Hide"
+      },
+      {
+        "Name": "Seven Minutes to Midnight"
+      },
+      {
+        "Name": "Homecoming"
+      },
+      {
+        "Name": "Six Months Ago"
+      },
+      {
+        "Name": "Fallout"
+      },
+      {
+        "Name": "The Fix"
+      },
+      {
+        "Name": "Distractions"
+      },
+      {
+        "Name": "Run!"
+      },
+      {
+        "Name": "Unexpected"
+      },
+      {
+        "Name": "Company Man"
+      },
+      {
+        "Name": "Company Man"
+      },
+      {
+        "Name": "Parasite"
+      },
+      {
+        "Name": "A Tale of Two Cities"
+      },
+      {
+        "Name": "Lost (Pilot, Part 1) [Premiere]"
+      },
+      {
+        "Name": "Man of Science, Man of Faith (Premiere)"
+      },
+      {
+        "Name": "Adrift"
+      },
+      {
+        "Name": "Lost (Pilot, Part 2)"
+      },
+      {
+        "Name": "The Glass Ballerina"
+      },
+      {
+        "Name": "Further Instructions"
+      },
+      {
+        "Name": "Orientation"
+      },
+      {
+        "Name": "Tabula Rasa"
+      },
+      {
+        "Name": "Every Man for Himself"
+      },
+      {
+        "Name": "Everybody Hates Hugo"
+      },
+      {
+        "Name": "Walkabout"
+      },
+      {
+        "Name": "...And Found"
+      },
+      {
+        "Name": "The Cost of Living"
+      },
+      {
+        "Name": "White Rabbit"
+      },
+      {
+        "Name": "Abandoned"
+      },
+      {
+        "Name": "House of the Rising Sun"
+      },
+      {
+        "Name": "I Do"
+      },
+      {
+        "Name": "Not In Portland"
+      },
+      {
+        "Name": "Not In Portland"
+      },
+      {
+        "Name": "The Moth"
+      },
+      {
+        "Name": "The Other 48 Days"
+      },
+      {
+        "Name": "Collision"
+      },
+      {
+        "Name": "Confidence Man"
+      },
+      {
+        "Name": "Flashes Before Your Eyes"
+      },
+      {
+        "Name": "Lost Survival Guide"
+      },
+      {
+        "Name": "Solitary"
+      },
+      {
+        "Name": "What Kate Did"
+      },
+      {
+        "Name": "Raised By Another"
+      },
+      {
+        "Name": "Stranger In a Strange Land"
+      },
+      {
+        "Name": "The 23rd Psalm"
+      },
+      {
+        "Name": "All the Best Cowboys Have Daddy Issues"
+      },
+      {
+        "Name": "The Hunting Party"
+      },
+      {
+        "Name": "Tricia Tanaka Is Dead"
+      },
+      {
+        "Name": "Enter 77"
+      },
+      {
+        "Name": "Fire + Water"
+      },
+      {
+        "Name": "Whatever the Case May Be"
+      },
+      {
+        "Name": "Hearts and Minds"
+      },
+      {
+        "Name": "Par Avion"
+      },
+      {
+        "Name": "The Long Con"
+      },
+      {
+        "Name": "One of Them"
+      },
+      {
+        "Name": "Special"
+      },
+      {
+        "Name": "The Man from Tallahassee"
+      },
+      {
+        "Name": "Exposé"
+      },
+      {
+        "Name": "Homecoming"
+      },
+      {
+        "Name": "Maternity Leave"
+      },
+      {
+        "Name": "Left Behind"
+      },
+      {
+        "Name": "Outlaws"
+      },
+      {
+        "Name": "The Whole Truth"
+      },
+      {
+        "Name": "...In Translation"
+      },
+      {
+        "Name": "Lockdown"
+      },
+      {
+        "Name": "One of Us"
+      },
+      {
+        "Name": "Catch-22"
+      },
+      {
+        "Name": "Dave"
+      },
+      {
+        "Name": "Numbers"
+      },
+      {
+        "Name": "D.O.C."
+      },
+      {
+        "Name": "Deus Ex Machina"
+      },
+      {
+        "Name": "S.O.S."
+      },
+      {
+        "Name": "Do No Harm"
+      },
+      {
+        "Name": "Two for the Road"
+      },
+      {
+        "Name": "The Greater Good"
+      },
+      {
+        "Name": "\"?\""
+      },
+      {
+        "Name": "Born to Run"
+      },
+      {
+        "Name": "Three Minutes"
+      },
+      {
+        "Name": "Exodus (Part 1)"
+      },
+      {
+        "Name": "Live Together, Die Alone, Pt. 1"
+      },
+      {
+        "Name": "Exodus (Part 2) [Season Finale]"
+      },
+      {
+        "Name": "Live Together, Die Alone, Pt. 2"
+      },
+      {
+        "Name": "Exodus (Part 3) [Season Finale]"
+      },
+      {
+        "Name": "All I Want Is You"
+      },
+      {
+        "Name": "Lemon"
+      },
+      {
+        "Name": "Once"
+      },
+      {
+        "Name": "Year to the Day"
+      },
+      {
+        "Name": "A Bencao E Outros"
+      },
+      {
+        "Name": "The Brig"
+      },
+      {
+        "Name": ".07%"
+      },
+      {
+        "Name": "Five Years Gone"
+      },
+      {
+        "Name": "The Hard Part"
+      },
+      {
+        "Name": "The Man Behind the Curtain"
+      },
+      {
+        "Name": "Greatest Hits"
+      },
+      {
+        "Name": "Landslide"
+      },
+      {
+        "Name": "The Office: An American Workplace (Pilot)"
+      },
+      {
+        "Name": "Diversity Day"
+      },
+      {
+        "Name": "Health Care"
+      },
+      {
+        "Name": "The Alliance"
+      },
+      {
+        "Name": "Basketball"
+      },
+      {
+        "Name": "Hot Girl"
+      },
+      {
+        "Name": "The Dundies"
+      },
+      {
+        "Name": "Sexual Harassment"
+      },
+      {
+        "Name": "Office Olympics"
+      },
+      {
+        "Name": "The Fire"
+      },
+      {
+        "Name": "Halloween"
+      },
+      {
+        "Name": "The Fight"
+      },
+      {
+        "Name": "The Client"
+      },
+      {
+        "Name": "Performance Review"
+      },
+      {
+        "Name": "Email Surveillance"
+      },
+      {
+        "Name": "Christmas Party"
+      },
+      {
+        "Name": "Booze Cruise"
+      },
+      {
+        "Name": "The Injury"
+      },
+      {
+        "Name": "The Secret"
+      },
+      {
+        "Name": "The Carpet"
+      },
+      {
+        "Name": "Boys and Girls"
+      },
+      {
+        "Name": "Valentine's Day"
+      },
+      {
+        "Name": "Dwight's Speech"
+      },
+      {
+        "Name": "Take Your Daughter to Work Day"
+      },
+      {
+        "Name": "Michael's Birthday"
+      },
+      {
+        "Name": "Drug Testing"
+      },
+      {
+        "Name": "Conflict Resolution"
+      },
+      {
+        "Name": "Casino Night - Season Finale"
+      },
+      {
+        "Name": "Gay Witch Hunt"
+      },
+      {
+        "Name": "The Convention"
+      },
+      {
+        "Name": "The Coup"
+      },
+      {
+        "Name": "Grief Counseling"
+      },
+      {
+        "Name": "The Initiation"
+      },
+      {
+        "Name": "Diwali"
+      },
+      {
+        "Name": "Branch Closing"
+      },
+      {
+        "Name": "The Merger"
+      },
+      {
+        "Name": "The Convict"
+      },
+      {
+        "Name": "A Benihana Christmas, Pts. 1 & 2"
+      },
+      {
+        "Name": "Back from Vacation"
+      },
+      {
+        "Name": "Traveling Salesmen"
+      },
+      {
+        "Name": "Producer's Cut: The Return"
+      },
+      {
+        "Name": "Ben Franklin"
+      },
+      {
+        "Name": "Phyllis's Wedding"
+      },
+      {
+        "Name": "Business School"
+      },
+      {
+        "Name": "Cocktails"
+      },
+      {
+        "Name": "The Negotiation"
+      },
+      {
+        "Name": "Safety Training"
+      },
+      {
+        "Name": "Product Recall"
+      },
+      {
+        "Name": "Women's Appreciation"
+      },
+      {
+        "Name": "Beach Games"
+      },
+      {
+        "Name": "The Job"
+      },
+      {
+        "Name": "How to Stop an Exploding Man"
+      },
+      {
+        "Name": "Through a Looking Glass"
+      },
+      {
+        "Name": "Battlestar Galactica, Pt. 1"
+      },
+      {
+        "Name": "Battlestar Galactica, Pt. 2"
+      },
+      {
+        "Name": "Battlestar Galactica, Pt. 3"
+      },
+      {
+        "Name": "Lost Planet of the Gods, Pt. 1"
+      },
+      {
+        "Name": "Lost Planet of the Gods, Pt. 2"
+      },
+      {
+        "Name": "The Lost Warrior"
+      },
+      {
+        "Name": "The Long Patrol"
+      },
+      {
+        "Name": "The Gun On Ice Planet Zero, Pt. 1"
+      },
+      {
+        "Name": "The Gun On Ice Planet Zero, Pt. 2"
+      },
+      {
+        "Name": "The Magnificent Warriors"
+      },
+      {
+        "Name": "The Young Lords"
+      },
+      {
+        "Name": "The Living Legend, Pt. 1"
+      },
+      {
+        "Name": "The Living Legend, Pt. 2"
+      },
+      {
+        "Name": "Fire In Space"
+      },
+      {
+        "Name": "War of the Gods, Pt. 1"
+      },
+      {
+        "Name": "War of the Gods, Pt. 2"
+      },
+      {
+        "Name": "The Man With Nine Lives"
+      },
+      {
+        "Name": "Murder On the Rising Star"
+      },
+      {
+        "Name": "Greetings from Earth, Pt. 1"
+      },
+      {
+        "Name": "Greetings from Earth, Pt. 2"
+      },
+      {
+        "Name": "Baltar's Escape"
+      },
+      {
+        "Name": "Experiment In Terra"
+      },
+      {
+        "Name": "Take the Celestra"
+      },
+      {
+        "Name": "The Hand of God"
+      },
+      {
+        "Name": "Pilot"
+      },
+      {
+        "Name": "Through the Looking Glass, Pt. 2"
+      },
+      {
+        "Name": "Through the Looking Glass, Pt. 1"
+      },
+      {
+        "Name": "War Pigs"
+      },
+      {
+        "Name": "Iron Man/Children of the Grave"
+      },
+      {
+        "Name": "Past, Present, and Future"
+      },
+      {
+        "Name": "The Beginning of the End"
+      },
+      {
+        "Name": "LOST In 8:15"
+      },
+      {
+        "Name": "Confirmed Dead"
+      },
+      {
+        "Name": "The Economist"
+      },
+      {
+        "Name": "Eggtown"
+      },
+      {
+        "Name": "The Constant"
+      },
+      {
+        "Name": "The Other Woman"
+      },
+      {
+        "Name": "Ji Yeon"
+      },
+      {
+        "Name": "Meet Kevin Johnson"
+      },
+      {
+        "Name": "The Shape of Things to Come"
+      },
+      {
+        "Name": "Something Nice Back Home"
+      },
+      {
+        "Name": "Cabin Fever"
+      },
+      {
+        "Name": "There's No Place Like Home, Pt. 1"
+      },
+      {
+        "Name": "There's No Place Like Home, Pt. 2"
+      },
+      {
+        "Name": "There's No Place Like Home, Pt. 3"
+      },
+      {
+        "Name": "Reach Down"
+      },
+      {
+        "Name": "Four Walled World"
+      },
+      {
+        "Name": "Miserere mei, Deus"
+      },
+      {
+        "Name": "The Messiah: Behold, I Tell You a Mystery... The Trumpet Shall Sound"
+      },
+      {
+        "Name": "Jupiter, the Bringer of Jollity"
+      },
+      {
+        "Name": "Adagio for Strings from the String Quartet, Op. 11"
+      },
+      {
+        "Name": "Branch Closing"
+      },
+      {
+        "Name": "The Return"
+      },
+      {
+        "Name": "Scheherazade, Op. 35: I. The Sea and Sindbad's Ship"
+      },
+      {
+        "Name": "Concerto for Piano No. 2 in F Minor, Op. 21: II. Larghetto"
+      },
+      {
+        "Name": "Karelia Suite, Op.11: 2. Ballade (Tempo Di Menuetto)"
+      },
+      {
+        "Name": "Concerto for Cello and Orchestra in E minor, Op. 85: I. Adagio - Moderato"
+      },
+      {
+        "Name": "Wellington's Victory or the Battle Symphony, Op.91: 2. Symphony of Triumph"
+      },
+      {
+        "Name": "On the Beautiful Blue Danube"
+      },
+      {
+        "Name": "Symphonie Fantastique, Op. 14: V. Songe d'une nuit du sabbat"
+      },
+      {
+        "Name": "Rehab (Hot Chip Remix)"
+      },
+      {
+        "Name": "You Sent Me Flying / Cherry"
+      },
+      {
+        "Name": "Amy Amy Amy (Outro)"
+      },
+      {
+        "Name": "Symphony No. 3 Op. 36 for Orchestra and Soprano \"Symfonia Piesni Zalosnych\" \\ Lento E Largo - Tranquillissimo"
+      },
+      {
+        "Name": "Concerto for Violin, Strings and Continuo in G Major, Op. 3, No. 9: I. Allegro"
+      }
+    ]
+  },
+  {
+    "id": "s_004",
+    "tier": "T1",
+    "question": "How many invoices were issued in 2022?",
+    "gold_sql": "SELECT COUNT(*) AS invoice_count FROM Invoice WHERE strftime('%Y', InvoiceDate) = '2022';",
+    "expected_result": [
+      {
+        "invoice_count": 83
+      }
+    ]
+  },
+  {
+    "id": "s_005",
+    "tier": "T2",
+    "question": "How many customers are there in each country?",
+    "gold_sql": "SELECT Country, COUNT(*) AS customer_count FROM Customer GROUP BY Country ORDER BY customer_count DESC;",
+    "expected_result": [
+      {
+        "Country": "USA",
+        "customer_count": 13
+      },
+      {
+        "Country": "Canada",
+        "customer_count": 8
+      },
+      {
+        "Country": "France",
+        "customer_count": 5
+      },
+      {
+        "Country": "Brazil",
+        "customer_count": 5
+      },
+      {
+        "Country": "Germany",
+        "customer_count": 4
+      },
+      {
+        "Country": "United Kingdom",
+        "customer_count": 3
+      },
+      {
+        "Country": "Portugal",
+        "customer_count": 2
+      },
+      {
+        "Country": "India",
+        "customer_count": 2
+      },
+      {
+        "Country": "Czech Republic",
+        "customer_count": 2
+      },
+      {
+        "Country": "Sweden",
+        "customer_count": 1
+      },
+      {
+        "Country": "Spain",
+        "customer_count": 1
+      },
+      {
+        "Country": "Poland",
+        "customer_count": 1
+      },
+      {
+        "Country": "Norway",
+        "customer_count": 1
+      },
+      {
+        "Country": "Netherlands",
+        "customer_count": 1
+      },
+      {
+        "Country": "Italy",
+        "customer_count": 1
+      },
+      {
+        "Country": "Ireland",
+        "customer_count": 1
+      },
+      {
+        "Country": "Hungary",
+        "customer_count": 1
+      },
+      {
+        "Country": "Finland",
+        "customer_count": 1
+      },
+      {
+        "Country": "Denmark",
+        "customer_count": 1
+      },
+      {
+        "Country": "Chile",
+        "customer_count": 1
+      },
+      {
+        "Country": "Belgium",
+        "customer_count": 1
+      },
+      {
+        "Country": "Austria",
+        "customer_count": 1
+      },
+      {
+        "Country": "Australia",
+        "customer_count": 1
+      },
+      {
+        "Country": "Argentina",
+        "customer_count": 1
+      }
+    ]
+  },
+  {
+    "id": "s_006",
+    "tier": "T2",
+    "question": "What is the total invoice amount per year?",
+    "gold_sql": "SELECT strftime('%Y', InvoiceDate) AS year, SUM(Total) AS total FROM Invoice GROUP BY year ORDER BY year;",
+    "expected_result": [
+      {
+        "year": "2021",
+        "total": 449.46
+      },
+      {
+        "year": "2022",
+        "total": 481.45
+      },
+      {
+        "year": "2023",
+        "total": 469.58
+      },
+      {
+        "year": "2024",
+        "total": 477.53
+      },
+      {
+        "year": "2025",
+        "total": 450.58
+      }
+    ]
+  },
+  {
+    "id": "s_007",
+    "tier": "T2",
+    "question": "What is the average track length in milliseconds per genre?",
+    "gold_sql": "SELECT g.Name AS genre, AVG(t.Milliseconds) AS avg_ms FROM Genre g JOIN Track t ON g.GenreId = t.GenreId GROUP BY g.GenreId, g.Name ORDER BY avg_ms DESC;",
+    "expected_result": [
+      {
+        "genre": "Sci Fi & Fantasy",
+        "avg_ms": 2911783.0384615385
+      },
+      {
+        "genre": "Science Fiction",
+        "avg_ms": 2625549.076923077
+      },
+      {
+        "genre": "Drama",
+        "avg_ms": 2575283.78125
+      },
+      {
+        "genre": "TV Shows",
+        "avg_ms": 2145041.0215053763
+      },
+      {
+        "genre": "Comedy",
+        "avg_ms": 1585263.705882353
+      },
+      {
+        "genre": "Metal",
+        "avg_ms": 309749.4438502674
+      },
+      {
+        "genre": "Electronica/Dance",
+        "avg_ms": 302985.8
+      },
+      {
+        "genre": "Heavy Metal",
+        "avg_ms": 297452.9285714286
+      },
+      {
+        "genre": "Classical",
+        "avg_ms": 293867.5675675676
+      },
+      {
+        "genre": "Jazz",
+        "avg_ms": 291755.3769230769
+      },
+      {
+        "genre": "Rock",
+        "avg_ms": 283910.0431765613
+      },
+      {
+        "genre": "Blues",
+        "avg_ms": 270359.77777777775
+      },
+      {
+        "genre": "Alternative",
+        "avg_ms": 264058.525
+      },
+      {
+        "genre": "Reggae",
+        "avg_ms": 247177.75862068965
+      },
+      {
+        "genre": "Soundtrack",
+        "avg_ms": 244370.88372093023
+      },
+      {
+        "genre": "Alternative & Punk",
+        "avg_ms": 234353.84939759035
+      },
+      {
+        "genre": "Latin",
+        "avg_ms": 232859.26252158894
+      },
+      {
+        "genre": "Pop",
+        "avg_ms": 229034.10416666666
+      },
+      {
+        "genre": "World",
+        "avg_ms": 224923.82142857142
+      },
+      {
+        "genre": "R&B/Soul",
+        "avg_ms": 220066.8524590164
+      },
+      {
+        "genre": "Bossa Nova",
+        "avg_ms": 219590.0
+      },
+      {
+        "genre": "Easy Listening",
+        "avg_ms": 189164.20833333334
+      },
+      {
+        "genre": "Hip Hop/Rap",
+        "avg_ms": 178176.2857142857
+      },
+      {
+        "genre": "Opera",
+        "avg_ms": 174813.0
+      },
+      {
+        "genre": "Rock And Roll",
+        "avg_ms": 134643.5
+      }
+    ]
+  },
+  {
+    "id": "s_008",
+    "tier": "T3",
+    "question": "How many albums has each artist released? Show artist name and album count, highest first.",
+    "gold_sql": "SELECT ar.Name AS artist, COUNT(al.AlbumId) AS album_count FROM Artist ar LEFT JOIN Album al ON ar.ArtistId = al.ArtistId GROUP BY ar.ArtistId, ar.Name ORDER BY album_count DESC;",
+    "expected_result": [
+      {
+        "artist": "Iron Maiden",
+        "album_count": 21
+      },
+      {
+        "artist": "Led Zeppelin",
+        "album_count": 14
+      },
+      {
+        "artist": "Deep Purple",
+        "album_count": 11
+      },
+      {
+        "artist": "Metallica",
+        "album_count": 10
+      },
+      {
+        "artist": "U2",
+        "album_count": 10
+      },
+      {
+        "artist": "Ozzy Osbourne",
+        "album_count": 6
+      },
+      {
+        "artist": "Pearl Jam",
+        "album_count": 5
+      },
+      {
+        "artist": "Various Artists",
+        "album_count": 4
+      },
+      {
+        "artist": "Faith No More",
+        "album_count": 4
+      },
+      {
+        "artist": "Foo Fighters",
+        "album_count": 4
+      },
+      {
+        "artist": "Lost",
+        "album_count": 4
+      },
+      {
+        "artist": "Van Halen",
+        "album_count": 4
+      },
+      {
+        "artist": "Audioslave",
+        "album_count": 3
+      },
+      {
+        "artist": "Gilberto Gil",
+        "album_count": 3
+      },
+      {
+        "artist": "Queen",
+        "album_count": 3
+      },
+      {
+        "artist": "Santana",
+        "album_count": 3
+      },
+      {
+        "artist": "Miles Davis",
+        "album_count": 3
+      },
+      {
+        "artist": "Guns N' Roses",
+        "album_count": 3
+      },
+      {
+        "artist": "Jamiroquai",
+        "album_count": 3
+      },
+      {
+        "artist": "Os Paralamas Do Sucesso",
+        "album_count": 3
+      },
+      {
+        "artist": "R.E.M.",
+        "album_count": 3
+      },
+      {
+        "artist": "Red Hot Chili Peppers",
+        "album_count": 3
+      },
+      {
+        "artist": "The Rolling Stones",
+        "album_count": 3
+      },
+      {
+        "artist": "The Office",
+        "album_count": 3
+      },
+      {
+        "artist": "Eugene Ormandy",
+        "album_count": 3
+      },
+      {
+        "artist": "Berliner Philharmoniker & Herbert Von Karajan",
+        "album_count": 3
+      },
+      {
+        "artist": "AC/DC",
+        "album_count": 2
+      },
+      {
+        "artist": "Accept",
+        "album_count": 2
+      },
+      {
+        "artist": "Antônio Carlos Jobim",
+        "album_count": 2
+      },
+      {
+        "artist": "Black Label Society",
+        "album_count": 2
+      },
+      {
+        "artist": "Black Sabbath",
+        "album_count": 2
+      },
+      {
+        "artist": "Caetano Veloso",
+        "album_count": 2
+      },
+      {
+        "artist": "Chico Science & Nação Zumbi",
+        "album_count": 2
+      },
+      {
+        "artist": "Cidade Negra",
+        "album_count": 2
+      },
+      {
+        "artist": "Milton Nascimento",
+        "album_count": 2
+      },
+      {
+        "artist": "Kiss",
+        "album_count": 2
+      },
+      {
+        "artist": "Spyro Gyra",
+        "album_count": 2
+      },
+      {
+        "artist": "Green Day",
+        "album_count": 2
+      },
+      {
+        "artist": "Creedence Clearwater Revival",
+        "album_count": 2
+      },
+      {
+        "artist": "Cássia Eller",
+        "album_count": 2
+      },
+      {
+        "artist": "Djavan",
+        "album_count": 2
+      },
+      {
+        "artist": "Eric Clapton",
+        "album_count": 2
+      },
+      {
+        "artist": "Legião Urbana",
+        "album_count": 2
+      },
+      {
+        "artist": "Lulu Santos",
+        "album_count": 2
+      },
+      {
+        "artist": "Nirvana",
+        "album_count": 2
+      },
+      {
+        "artist": "Skank",
+        "album_count": 2
+      },
+      {
+        "artist": "Smashing Pumpkins",
+        "album_count": 2
+      },
+      {
+        "artist": "The Black Crowes",
+        "album_count": 2
+      },
+      {
+        "artist": "The Cult",
+        "album_count": 2
+      },
+      {
+        "artist": "The Tea Party",
+        "album_count": 2
+      },
+      {
+        "artist": "Tim Maia",
+        "album_count": 2
+      },
+      {
+        "artist": "Titãs",
+        "album_count": 2
+      },
+      {
+        "artist": "Battlestar Galactica",
+        "album_count": 2
+      },
+      {
+        "artist": "English Concert & Trevor Pinnock",
+        "album_count": 2
+      },
+      {
+        "artist": "Michael Tilson Thomas & San Francisco Symphony",
+        "album_count": 2
+      },
+      {
+        "artist": "Amy Winehouse",
+        "album_count": 2
+      },
+      {
+        "artist": "Aerosmith",
+        "album_count": 1
+      },
+      {
+        "artist": "Alanis Morissette",
+        "album_count": 1
+      },
+      {
+        "artist": "Alice In Chains",
+        "album_count": 1
+      },
+      {
+        "artist": "Apocalyptica",
+        "album_count": 1
+      },
+      {
+        "artist": "BackBeat",
+        "album_count": 1
+      },
+      {
+        "artist": "Billy Cobham",
+        "album_count": 1
+      },
+      {
+        "artist": "Body Count",
+        "album_count": 1
+      },
+      {
+        "artist": "Bruce Dickinson",
+        "album_count": 1
+      },
+      {
+        "artist": "Buddy Guy",
+        "album_count": 1
+      },
+      {
+        "artist": "Chico Buarque",
+        "album_count": 1
+      },
+      {
+        "artist": "Cláudio Zoli",
+        "album_count": 1
+      },
+      {
+        "artist": "Frank Zappa & Captain Beefheart",
+        "album_count": 1
+      },
+      {
+        "artist": "Marcos Valle",
+        "album_count": 1
+      },
+      {
+        "artist": "O Rappa",
+        "album_count": 1
+      },
+      {
+        "artist": "Ed Motta",
+        "album_count": 1
+      },
+      {
+        "artist": "Elis Regina",
+        "album_count": 1
+      },
+      {
+        "artist": "Jorge Ben",
+        "album_count": 1
+      },
+      {
+        "artist": "David Coverdale",
+        "album_count": 1
+      },
+      {
+        "artist": "Gonzaguinha",
+        "album_count": 1
+      },
+      {
+        "artist": "Os Mutantes",
+        "album_count": 1
+      },
+      {
+        "artist": "Gene Krupa",
+        "album_count": 1
+      },
+      {
+        "artist": "Toquinho & Vinícius",
+        "album_count": 1
+      },
+      {
+        "artist": "Vinícius De Moraes",
+        "album_count": 1
+      },
+      {
+        "artist": "Def Leppard",
+        "album_count": 1
+      },
+      {
+        "artist": "Dennis Chambers",
+        "album_count": 1
+      },
+      {
+        "artist": "Falamansa",
+        "album_count": 1
+      },
+      {
+        "artist": "Frank Sinatra",
+        "album_count": 1
+      },
+      {
+        "artist": "Funk Como Le Gusta",
+        "album_count": 1
+      },
+      {
+        "artist": "Godsmack",
+        "album_count": 1
+      },
+      {
+        "artist": "Incognito",
+        "album_count": 1
+      },
+      {
+        "artist": "James Brown",
+        "album_count": 1
+      },
+      {
+        "artist": "JET",
+        "album_count": 1
+      },
+      {
+        "artist": "Jimi Hendrix",
+        "album_count": 1
+      },
+      {
+        "artist": "Joe Satriani",
+        "album_count": 1
+      },
+      {
+        "artist": "Jota Quest",
+        "album_count": 1
+      },
+      {
+        "artist": "João Suplicy",
+        "album_count": 1
+      },
+      {
+        "artist": "Judas Priest",
+        "album_count": 1
+      },
+      {
+        "artist": "Lenny Kravitz",
+        "album_count": 1
+      },
+      {
+        "artist": "Marillion",
+        "album_count": 1
+      },
+      {
+        "artist": "Marisa Monte",
+        "album_count": 1
+      },
+      {
+        "artist": "Marvin Gaye",
+        "album_count": 1
+      },
+      {
+        "artist": "Men At Work",
+        "album_count": 1
+      },
+      {
+        "artist": "Motörhead",
+        "album_count": 1
+      },
+      {
+        "artist": "Mônica Marianno",
+        "album_count": 1
+      },
+      {
+        "artist": "Mötley Crüe",
+        "album_count": 1
+      },
+      {
+        "artist": "O Terço",
+        "album_count": 1
+      },
+      {
+        "artist": "Olodum",
+        "album_count": 1
+      },
+      {
+        "artist": "Page & Plant",
+        "album_count": 1
+      },
+      {
+        "artist": "Passengers",
+        "album_count": 1
+      },
+      {
+        "artist": "Paul D'Ianno",
+        "album_count": 1
+      },
+      {
+        "artist": "Pink Floyd",
+        "album_count": 1
+      },
+      {
+        "artist": "Planet Hemp",
+        "album_count": 1
+      },
+      {
+        "artist": "R.E.M. Feat. Kate Pearson",
+        "album_count": 1
+      },
+      {
+        "artist": "Raimundos",
+        "album_count": 1
+      },
+      {
+        "artist": "Raul Seixas",
+        "album_count": 1
+      },
+      {
+        "artist": "Rush",
+        "album_count": 1
+      },
+      {
+        "artist": "Soundgarden",
+        "album_count": 1
+      },
+      {
+        "artist": "Stevie Ray Vaughan & Double Trouble",
+        "album_count": 1
+      },
+      {
+        "artist": "Stone Temple Pilots",
+        "album_count": 1
+      },
+      {
+        "artist": "System Of A Down",
+        "album_count": 1
+      },
+      {
+        "artist": "Terry Bozzio, Tony Levin & Steve Stevens",
+        "album_count": 1
+      },
+      {
+        "artist": "The Clash",
+        "album_count": 1
+      },
+      {
+        "artist": "The Doors",
+        "album_count": 1
+      },
+      {
+        "artist": "The Police",
+        "album_count": 1
+      },
+      {
+        "artist": "The Who",
+        "album_count": 1
+      },
+      {
+        "artist": "Heroes",
+        "album_count": 1
+      },
+      {
+        "artist": "UB40",
+        "album_count": 1
+      },
+      {
+        "artist": "Velvet Revolver",
+        "album_count": 1
+      },
+      {
+        "artist": "Zeca Pagodinho",
+        "album_count": 1
+      },
+      {
+        "artist": "Dread Zeppelin",
+        "album_count": 1
+      },
+      {
+        "artist": "Battlestar Galactica (Classic)",
+        "album_count": 1
+      },
+      {
+        "artist": "Aquaman",
+        "album_count": 1
+      },
+      {
+        "artist": "Scorpions",
+        "album_count": 1
+      },
+      {
+        "artist": "House Of Pain",
+        "album_count": 1
+      },
+      {
+        "artist": "Cake",
+        "album_count": 1
+      },
+      {
+        "artist": "Aisha Duo",
+        "album_count": 1
+      },
+      {
+        "artist": "Habib Koité and Bamada",
+        "album_count": 1
+      },
+      {
+        "artist": "Karsh Kale",
+        "album_count": 1
+      },
+      {
+        "artist": "The Posies",
+        "album_count": 1
+      },
+      {
+        "artist": "Luciana Souza/Romero Lubambo",
+        "album_count": 1
+      },
+      {
+        "artist": "Aaron Goldberg",
+        "album_count": 1
+      },
+      {
+        "artist": "Nicolaus Esterhazy Sinfonia",
+        "album_count": 1
+      },
+      {
+        "artist": "Temple of the Dog",
+        "album_count": 1
+      },
+      {
+        "artist": "Chris Cornell",
+        "album_count": 1
+      },
+      {
+        "artist": "Alberto Turco & Nova Schola Gregoriana",
+        "album_count": 1
+      },
+      {
+        "artist": "Richard Marlow & The Choir of Trinity College, Cambridge",
+        "album_count": 1
+      },
+      {
+        "artist": "Anne-Sophie Mutter, Herbert Von Karajan & Wiener Philharmoniker",
+        "album_count": 1
+      },
+      {
+        "artist": "Hilary Hahn, Jeffrey Kahane, Los Angeles Chamber Orchestra & Margaret Batjer",
+        "album_count": 1
+      },
+      {
+        "artist": "Wilhelm Kempff",
+        "album_count": 1
+      },
+      {
+        "artist": "Yo-Yo Ma",
+        "album_count": 1
+      },
+      {
+        "artist": "Scholars Baroque Ensemble",
+        "album_count": 1
+      },
+      {
+        "artist": "Academy of St. Martin in the Fields & Sir Neville Marriner",
+        "album_count": 1
+      },
+      {
+        "artist": "Academy of St. Martin in the Fields Chamber Ensemble & Sir Neville Marriner",
+        "album_count": 1
+      },
+      {
+        "artist": "Berliner Philharmoniker, Claudio Abbado & Sabine Meyer",
+        "album_count": 1
+      },
+      {
+        "artist": "Royal Philharmonic Orchestra & Sir Thomas Beecham",
+        "album_count": 1
+      },
+      {
+        "artist": "Orchestre Révolutionnaire et Romantique & John Eliot Gardiner",
+        "album_count": 1
+      },
+      {
+        "artist": "Britten Sinfonia, Ivor Bolton & Lesley Garrett",
+        "album_count": 1
+      },
+      {
+        "artist": "Chicago Symphony Chorus, Chicago Symphony Orchestra & Sir Georg Solti",
+        "album_count": 1
+      },
+      {
+        "artist": "Sir Georg Solti & Wiener Philharmoniker",
+        "album_count": 1
+      },
+      {
+        "artist": "Academy of St. Martin in the Fields, John Birch, Sir Neville Marriner & Sylvia McNair",
+        "album_count": 1
+      },
+      {
+        "artist": "London Symphony Orchestra & Sir Charles Mackerras",
+        "album_count": 1
+      },
+      {
+        "artist": "Barry Wordsworth & BBC Concert Orchestra",
+        "album_count": 1
+      },
+      {
+        "artist": "Herbert Von Karajan, Mirella Freni & Wiener Philharmoniker",
+        "album_count": 1
+      },
+      {
+        "artist": "Luciano Pavarotti",
+        "album_count": 1
+      },
+      {
+        "artist": "Leonard Bernstein & New York Philharmonic",
+        "album_count": 1
+      },
+      {
+        "artist": "Boston Symphony Orchestra & Seiji Ozawa",
+        "album_count": 1
+      },
+      {
+        "artist": "Aaron Copland & London Symphony Orchestra",
+        "album_count": 1
+      },
+      {
+        "artist": "Ton Koopman",
+        "album_count": 1
+      },
+      {
+        "artist": "Sergei Prokofiev & Yuri Temirkanov",
+        "album_count": 1
+      },
+      {
+        "artist": "Chicago Symphony Orchestra & Fritz Reiner",
+        "album_count": 1
+      },
+      {
+        "artist": "Orchestra of The Age of Enlightenment",
+        "album_count": 1
+      },
+      {
+        "artist": "Emanuel Ax, Eugene Ormandy & Philadelphia Orchestra",
+        "album_count": 1
+      },
+      {
+        "artist": "James Levine",
+        "album_count": 1
+      },
+      {
+        "artist": "Berliner Philharmoniker & Hans Rosbaud",
+        "album_count": 1
+      },
+      {
+        "artist": "Maurizio Pollini",
+        "album_count": 1
+      },
+      {
+        "artist": "Gustav Mahler",
+        "album_count": 1
+      },
+      {
+        "artist": "Felix Schmidt, London Symphony Orchestra & Rafael Frühbeck de Burgos",
+        "album_count": 1
+      },
+      {
+        "artist": "Edo de Waart & San Francisco Symphony",
+        "album_count": 1
+      },
+      {
+        "artist": "Antal Doráti & London Symphony Orchestra",
+        "album_count": 1
+      },
+      {
+        "artist": "Choir Of Westminster Abbey & Simon Preston",
+        "album_count": 1
+      },
+      {
+        "artist": "Chor der Wiener Staatsoper, Herbert Von Karajan & Wiener Philharmoniker",
+        "album_count": 1
+      },
+      {
+        "artist": "The King's Singers",
+        "album_count": 1
+      },
+      {
+        "artist": "Sir Georg Solti, Sumi Jo & Wiener Philharmoniker",
+        "album_count": 1
+      },
+      {
+        "artist": "Christopher O'Riley",
+        "album_count": 1
+      },
+      {
+        "artist": "Fretwork",
+        "album_count": 1
+      },
+      {
+        "artist": "Calexico",
+        "album_count": 1
+      },
+      {
+        "artist": "Otto Klemperer & Philharmonia Orchestra",
+        "album_count": 1
+      },
+      {
+        "artist": "Yehudi Menuhin",
+        "album_count": 1
+      },
+      {
+        "artist": "Philharmonia Orchestra & Sir Neville Marriner",
+        "album_count": 1
+      },
+      {
+        "artist": "Academy of St. Martin in the Fields, Sir Neville Marriner & Thurston Dart",
+        "album_count": 1
+      },
+      {
+        "artist": "Les Arts Florissants & William Christie",
+        "album_count": 1
+      },
+      {
+        "artist": "The 12 Cellists of The Berlin Philharmonic",
+        "album_count": 1
+      },
+      {
+        "artist": "Adrian Leaper & Doreen de Feis",
+        "album_count": 1
+      },
+      {
+        "artist": "Roger Norrington, London Classical Players",
+        "album_count": 1
+      },
+      {
+        "artist": "Charles Dutoit & L'Orchestre Symphonique de Montréal",
+        "album_count": 1
+      },
+      {
+        "artist": "Equale Brass Ensemble, John Eliot Gardiner & Munich Monteverdi Orchestra and Choir",
+        "album_count": 1
+      },
+      {
+        "artist": "Kent Nagano and Orchestre de l'Opéra de Lyon",
+        "album_count": 1
+      },
+      {
+        "artist": "Julian Bream",
+        "album_count": 1
+      },
+      {
+        "artist": "Martin Roscoe",
+        "album_count": 1
+      },
+      {
+        "artist": "Göteborgs Symfoniker & Neeme Järvi",
+        "album_count": 1
+      },
+      {
+        "artist": "Itzhak Perlman",
+        "album_count": 1
+      },
+      {
+        "artist": "Michele Campanella",
+        "album_count": 1
+      },
+      {
+        "artist": "Gerald Moore",
+        "album_count": 1
+      },
+      {
+        "artist": "Mela Tenenbaum, Pro Musica Prague & Richard Kapp",
+        "album_count": 1
+      },
+      {
+        "artist": "Emerson String Quartet",
+        "album_count": 1
+      },
+      {
+        "artist": "C. Monteverdi, Nigel Rogers - Chiaroscuro; London Baroque; London Cornett & Sackbu",
+        "album_count": 1
+      },
+      {
+        "artist": "Nash Ensemble",
+        "album_count": 1
+      },
+      {
+        "artist": "Philip Glass Ensemble",
+        "album_count": 1
+      },
+      {
+        "artist": "Milton Nascimento & Bebeto",
+        "album_count": 0
+      },
+      {
+        "artist": "Azymuth",
+        "album_count": 0
+      },
+      {
+        "artist": "João Gilberto",
+        "album_count": 0
+      },
+      {
+        "artist": "Bebel Gilberto",
+        "album_count": 0
+      },
+      {
+        "artist": "Jorge Vercilo",
+        "album_count": 0
+      },
+      {
+        "artist": "Baby Consuelo",
+        "album_count": 0
+      },
+      {
+        "artist": "Ney Matogrosso",
+        "album_count": 0
+      },
+      {
+        "artist": "Luiz Melodia",
+        "album_count": 0
+      },
+      {
+        "artist": "Nando Reis",
+        "album_count": 0
+      },
+      {
+        "artist": "Pedro Luís & A Parede",
+        "album_count": 0
+      },
+      {
+        "artist": "Banda Black Rio",
+        "album_count": 0
+      },
+      {
+        "artist": "Fernanda Porto",
+        "album_count": 0
+      },
+      {
+        "artist": "Os Cariocas",
+        "album_count": 0
+      },
+      {
+        "artist": "A Cor Do Som",
+        "album_count": 0
+      },
+      {
+        "artist": "Kid Abelha",
+        "album_count": 0
+      },
+      {
+        "artist": "Sandra De Sá",
+        "album_count": 0
+      },
+      {
+        "artist": "Hermeto Pascoal",
+        "album_count": 0
+      },
+      {
+        "artist": "Barão Vermelho",
+        "album_count": 0
+      },
+      {
+        "artist": "Edson, DJ Marky & DJ Patife Featuring Fernanda Porto",
+        "album_count": 0
+      },
+      {
+        "artist": "Santana Feat. Dave Matthews",
+        "album_count": 0
+      },
+      {
+        "artist": "Santana Feat. Everlast",
+        "album_count": 0
+      },
+      {
+        "artist": "Santana Feat. Rob Thomas",
+        "album_count": 0
+      },
+      {
+        "artist": "Santana Feat. Lauryn Hill & Cee-Lo",
+        "album_count": 0
+      },
+      {
+        "artist": "Santana Feat. The Project G&B",
+        "album_count": 0
+      },
+      {
+        "artist": "Santana Feat. Maná",
+        "album_count": 0
+      },
+      {
+        "artist": "Santana Feat. Eagle-Eye Cherry",
+        "album_count": 0
+      },
+      {
+        "artist": "Santana Feat. Eric Clapton",
+        "album_count": 0
+      },
+      {
+        "artist": "Vinícius De Moraes & Baden Powell",
+        "album_count": 0
+      },
+      {
+        "artist": "Vinícius E Qurteto Em Cy",
+        "album_count": 0
+      },
+      {
+        "artist": "Vinícius E Odette Lara",
+        "album_count": 0
+      },
+      {
+        "artist": "Vinicius, Toquinho & Quarteto Em Cy",
+        "album_count": 0
+      },
+      {
+        "artist": "Motörhead & Girlschool",
+        "album_count": 0
+      },
+      {
+        "artist": "Peter Tosh",
+        "album_count": 0
+      },
+      {
+        "artist": "R.E.M. Feat. KRS-One",
+        "album_count": 0
+      },
+      {
+        "artist": "Simply Red",
+        "album_count": 0
+      },
+      {
+        "artist": "Whitesnake",
+        "album_count": 0
+      },
+      {
+        "artist": "Christina Aguilera featuring BigElf",
+        "album_count": 0
+      },
+      {
+        "artist": "Aerosmith & Sierra Leone's Refugee Allstars",
+        "album_count": 0
+      },
+      {
+        "artist": "Los Lonely Boys",
+        "album_count": 0
+      },
+      {
+        "artist": "Corinne Bailey Rae",
+        "album_count": 0
+      },
+      {
+        "artist": "Dhani Harrison & Jakob Dylan",
+        "album_count": 0
+      },
+      {
+        "artist": "Jackson Browne",
+        "album_count": 0
+      },
+      {
+        "artist": "Avril Lavigne",
+        "album_count": 0
+      },
+      {
+        "artist": "Big & Rich",
+        "album_count": 0
+      },
+      {
+        "artist": "Youssou N'Dour",
+        "album_count": 0
+      },
+      {
+        "artist": "Black Eyed Peas",
+        "album_count": 0
+      },
+      {
+        "artist": "Jack Johnson",
+        "album_count": 0
+      },
+      {
+        "artist": "Ben Harper",
+        "album_count": 0
+      },
+      {
+        "artist": "Snow Patrol",
+        "album_count": 0
+      },
+      {
+        "artist": "Matisyahu",
+        "album_count": 0
+      },
+      {
+        "artist": "The Postal Service",
+        "album_count": 0
+      },
+      {
+        "artist": "Jaguares",
+        "album_count": 0
+      },
+      {
+        "artist": "The Flaming Lips",
+        "album_count": 0
+      },
+      {
+        "artist": "Jack's Mannequin & Mick Fleetwood",
+        "album_count": 0
+      },
+      {
+        "artist": "Regina Spektor",
+        "album_count": 0
+      },
+      {
+        "artist": "Xis",
+        "album_count": 0
+      },
+      {
+        "artist": "Nega Gizza",
+        "album_count": 0
+      },
+      {
+        "artist": "Gustavo & Andres Veiga & Salazar",
+        "album_count": 0
+      },
+      {
+        "artist": "Rodox",
+        "album_count": 0
+      },
+      {
+        "artist": "Charlie Brown Jr.",
+        "album_count": 0
+      },
+      {
+        "artist": "Pedro Luís E A Parede",
+        "album_count": 0
+      },
+      {
+        "artist": "Los Hermanos",
+        "album_count": 0
+      },
+      {
+        "artist": "Mundo Livre S/A",
+        "album_count": 0
+      },
+      {
+        "artist": "Otto",
+        "album_count": 0
+      },
+      {
+        "artist": "Instituto",
+        "album_count": 0
+      },
+      {
+        "artist": "Nação Zumbi",
+        "album_count": 0
+      },
+      {
+        "artist": "DJ Dolores & Orchestra Santa Massa",
+        "album_count": 0
+      },
+      {
+        "artist": "Seu Jorge",
+        "album_count": 0
+      },
+      {
+        "artist": "Sabotage E Instituto",
+        "album_count": 0
+      },
+      {
+        "artist": "Stereo Maracana",
+        "album_count": 0
+      },
+      {
+        "artist": "Academy of St. Martin in the Fields, Sir Neville Marriner & William Bennett",
+        "album_count": 0
+      }
+    ]
+  },
+  {
+    "id": "s_009",
+    "tier": "T3",
+    "question": "For each employee, how many customers in the USA do they support?",
+    "gold_sql": "SELECT e.FirstName, e.LastName, COUNT(c.CustomerId) AS us_customer_count FROM Employee e LEFT JOIN Customer c   ON e.EmployeeId = c.SupportRepId AND c.Country = 'USA' GROUP BY e.EmployeeId, e.FirstName, e.LastName ORDER BY us_customer_count DESC;",
+    "expected_result": [
+      {
+        "FirstName": "Margaret",
+        "LastName": "Park",
+        "us_customer_count": 6
+      },
+      {
+        "FirstName": "Steve",
+        "LastName": "Johnson",
+        "us_customer_count": 4
+      },
+      {
+        "FirstName": "Jane",
+        "LastName": "Peacock",
+        "us_customer_count": 3
+      },
+      {
+        "FirstName": "Andrew",
+        "LastName": "Adams",
+        "us_customer_count": 0
+      },
+      {
+        "FirstName": "Nancy",
+        "LastName": "Edwards",
+        "us_customer_count": 0
+      },
+      {
+        "FirstName": "Michael",
+        "LastName": "Mitchell",
+        "us_customer_count": 0
+      },
+      {
+        "FirstName": "Robert",
+        "LastName": "King",
+        "us_customer_count": 0
+      },
+      {
+        "FirstName": "Laura",
+        "LastName": "Callahan",
+        "us_customer_count": 0
+      }
+    ]
+  },
+  {
+    "id": "s_010",
+    "tier": "T3",
+    "question": "How many tracks of each genre are in the 'Music' playlist?",
+    "gold_sql": "SELECT g.Name AS genre, COUNT(*) AS track_count FROM Playlist p JOIN PlaylistTrack pt ON p.PlaylistId = pt.PlaylistId JOIN Track t ON pt.TrackId = t.TrackId JOIN Genre g ON t.GenreId = g.GenreId WHERE p.Name = 'Music' GROUP BY g.GenreId, g.Name ORDER BY track_count DESC;",
+    "expected_result": [
+      {
+        "genre": "Rock",
+        "track_count": 2594
+      },
+      {
+        "genre": "Latin",
+        "track_count": 1158
+      },
+      {
+        "genre": "Metal",
+        "track_count": 748
+      },
+      {
+        "genre": "Alternative & Punk",
+        "track_count": 664
+      },
+      {
+        "genre": "Jazz",
+        "track_count": 260
+      },
+      {
+        "genre": "Blues",
+        "track_count": 162
+      },
+      {
+        "genre": "Classical",
+        "track_count": 148
+      },
+      {
+        "genre": "R&B/Soul",
+        "track_count": 122
+      },
+      {
+        "genre": "Reggae",
+        "track_count": 116
+      },
+      {
+        "genre": "Pop",
+        "track_count": 96
+      },
+      {
+        "genre": "Soundtrack",
+        "track_count": 86
+      },
+      {
+        "genre": "Alternative",
+        "track_count": 80
+      },
+      {
+        "genre": "Hip Hop/Rap",
+        "track_count": 70
+      },
+      {
+        "genre": "Electronica/Dance",
+        "track_count": 60
+      },
+      {
+        "genre": "Heavy Metal",
+        "track_count": 56
+      },
+      {
+        "genre": "World",
+        "track_count": 56
+      },
+      {
+        "genre": "Easy Listening",
+        "track_count": 48
+      },
+      {
+        "genre": "Bossa Nova",
+        "track_count": 30
+      },
+      {
+        "genre": "Rock And Roll",
+        "track_count": 24
+      },
+      {
+        "genre": "Opera",
+        "track_count": 2
+      }
+    ]
+  },
+  {
+    "id": "s_011",
+    "tier": "T4",
+    "question": "Who are the top 5 artists by total invoice revenue?",
+    "gold_sql": "SELECT ar.Name AS artist, SUM(il.UnitPrice * il.Quantity) AS revenue FROM Artist ar JOIN Album al ON ar.ArtistId = al.ArtistId JOIN Track t ON al.AlbumId = t.AlbumId JOIN InvoiceLine il ON t.TrackId = il.TrackId GROUP BY ar.ArtistId, ar.Name ORDER BY revenue DESC LIMIT 5;",
+    "expected_result": [
+      {
+        "artist": "Iron Maiden",
+        "revenue": 138.6
+      },
+      {
+        "artist": "U2",
+        "revenue": 105.92999999999999
+      },
+      {
+        "artist": "Metallica",
+        "revenue": 90.09
+      },
+      {
+        "artist": "Led Zeppelin",
+        "revenue": 86.13
+      },
+      {
+        "artist": "Lost",
+        "revenue": 81.59
+      }
+    ]
+  },
+  {
+    "id": "s_012",
+    "tier": "T4",
+    "question": "Show the top 10 customers by lifetime spending. Include their country.",
+    "gold_sql": "SELECT c.FirstName, c.LastName, c.Country, SUM(i.Total) AS lifetime_spend FROM Customer c JOIN Invoice i ON c.CustomerId = i.CustomerId GROUP BY c.CustomerId, c.FirstName, c.LastName, c.Country ORDER BY lifetime_spend DESC LIMIT 10;",
+    "expected_result": [
+      {
+        "FirstName": "Helena",
+        "LastName": "Holý",
+        "Country": "Czech Republic",
+        "lifetime_spend": 49.62
+      },
+      {
+        "FirstName": "Richard",
+        "LastName": "Cunningham",
+        "Country": "USA",
+        "lifetime_spend": 47.62
+      },
+      {
+        "FirstName": "Luis",
+        "LastName": "Rojas",
+        "Country": "Chile",
+        "lifetime_spend": 46.62
+      },
+      {
+        "FirstName": "Ladislav",
+        "LastName": "Kovács",
+        "Country": "Hungary",
+        "lifetime_spend": 45.62
+      },
+      {
+        "FirstName": "Hugh",
+        "LastName": "O'Reilly",
+        "Country": "Ireland",
+        "lifetime_spend": 45.62
+      },
+      {
+        "FirstName": "Frank",
+        "LastName": "Ralston",
+        "Country": "USA",
+        "lifetime_spend": 43.62
+      },
+      {
+        "FirstName": "Julia",
+        "LastName": "Barnett",
+        "Country": "USA",
+        "lifetime_spend": 43.62
+      },
+      {
+        "FirstName": "Fynn",
+        "LastName": "Zimmermann",
+        "Country": "Germany",
+        "lifetime_spend": 43.62
+      },
+      {
+        "FirstName": "Astrid",
+        "LastName": "Gruber",
+        "Country": "Austria",
+        "lifetime_spend": 42.62
+      },
+      {
+        "FirstName": "Victor",
+        "LastName": "Stevens",
+        "Country": "USA",
+        "lifetime_spend": 42.62
+      }
+    ]
+  },
+  {
+    "id": "s_013",
+    "tier": "T4",
+    "question": "What are the 5 best-selling tracks by total quantity sold?",
+    "gold_sql": "SELECT t.Name AS track, SUM(il.Quantity) AS units_sold FROM Track t JOIN InvoiceLine il ON t.TrackId = il.TrackId GROUP BY t.TrackId, t.Name ORDER BY units_sold DESC LIMIT 5;",
+    "expected_result": [
+      {
+        "track": "Balls to the Wall",
+        "units_sold": 2
+      },
+      {
+        "track": "Inject The Venom",
+        "units_sold": 2
+      },
+      {
+        "track": "Snowballed",
+        "units_sold": 2
+      },
+      {
+        "track": "Overdose",
+        "units_sold": 2
+      },
+      {
+        "track": "Deuces Are Wild",
+        "units_sold": 2
+      }
+    ]
+  },
+  {
+    "id": "s_014",
+    "tier": "T5",
+    "question": "For each country, rank customers by lifetime spending and return the top spender per country.",
+    "gold_sql": "WITH ranked AS (  SELECT c.Country, c.FirstName, c.LastName,          COALESCE(SUM(i.Total), 0) AS spend,          RANK() OVER (PARTITION BY c.Country ORDER BY COALESCE(SUM(i.Total), 0) DESC) AS rk   FROM Customer c LEFT JOIN Invoice i ON c.CustomerId = i.CustomerId   GROUP BY c.CustomerId, c.Country, c.FirstName, c.LastName) SELECT Country, FirstName, LastName, spend FROM ranked WHERE rk = 1 ORDER BY Country;",
+    "expected_result": [
+      {
+        "Country": "Argentina",
+        "FirstName": "Diego",
+        "LastName": "Gutiérrez",
+        "spend": 37.62
+      },
+      {
+        "Country": "Australia",
+        "FirstName": "Mark",
+        "LastName": "Taylor",
+        "spend": 37.62
+      },
+      {
+        "Country": "Austria",
+        "FirstName": "Astrid",
+        "LastName": "Gruber",
+        "spend": 42.62
+      },
+      {
+        "Country": "Belgium",
+        "FirstName": "Daan",
+        "LastName": "Peeters",
+        "spend": 37.62
+      },
+      {
+        "Country": "Brazil",
+        "FirstName": "Luís",
+        "LastName": "Gonçalves",
+        "spend": 39.62
+      },
+      {
+        "Country": "Canada",
+        "FirstName": "François",
+        "LastName": "Tremblay",
+        "spend": 39.62
+      },
+      {
+        "Country": "Chile",
+        "FirstName": "Luis",
+        "LastName": "Rojas",
+        "spend": 46.62
+      },
+      {
+        "Country": "Czech Republic",
+        "FirstName": "Helena",
+        "LastName": "Holý",
+        "spend": 49.62
+      },
+      {
+        "Country": "Denmark",
+        "FirstName": "Kara",
+        "LastName": "Nielsen",
+        "spend": 37.62
+      },
+      {
+        "Country": "Finland",
+        "FirstName": "Terhi",
+        "LastName": "Hämäläinen",
+        "spend": 41.62
+      },
+      {
+        "Country": "France",
+        "FirstName": "Isabelle",
+        "LastName": "Mercier",
+        "spend": 40.62
+      },
+      {
+        "Country": "Germany",
+        "FirstName": "Fynn",
+        "LastName": "Zimmermann",
+        "spend": 43.62
+      },
+      {
+        "Country": "Hungary",
+        "FirstName": "Ladislav",
+        "LastName": "Kovács",
+        "spend": 45.62
+      },
+      {
+        "Country": "India",
+        "FirstName": "Manoj",
+        "LastName": "Pareek",
+        "spend": 38.62
+      },
+      {
+        "Country": "Ireland",
+        "FirstName": "Hugh",
+        "LastName": "O'Reilly",
+        "spend": 45.62
+      },
+      {
+        "Country": "Italy",
+        "FirstName": "Lucas",
+        "LastName": "Mancini",
+        "spend": 37.62
+      },
+      {
+        "Country": "Netherlands",
+        "FirstName": "Johannes",
+        "LastName": "Van der Berg",
+        "spend": 40.62
+      },
+      {
+        "Country": "Norway",
+        "FirstName": "Bjørn",
+        "LastName": "Hansen",
+        "spend": 39.62
+      },
+      {
+        "Country": "Poland",
+        "FirstName": "Stanisław",
+        "LastName": "Wójcik",
+        "spend": 37.62
+      },
+      {
+        "Country": "Portugal",
+        "FirstName": "João",
+        "LastName": "Fernandes",
+        "spend": 39.62
+      },
+      {
+        "Country": "Spain",
+        "FirstName": "Enrique",
+        "LastName": "Muñoz",
+        "spend": 37.62
+      },
+      {
+        "Country": "Sweden",
+        "FirstName": "Joakim",
+        "LastName": "Johansson",
+        "spend": 38.62
+      },
+      {
+        "Country": "USA",
+        "FirstName": "Richard",
+        "LastName": "Cunningham",
+        "spend": 47.62
+      },
+      {
+        "Country": "United Kingdom",
+        "FirstName": "Emma",
+        "LastName": "Jones",
+        "spend": 37.62
+      },
+      {
+        "Country": "United Kingdom",
+        "FirstName": "Phil",
+        "LastName": "Hughes",
+        "spend": 37.62
+      },
+      {
+        "Country": "United Kingdom",
+        "FirstName": "Steve",
+        "LastName": "Murray",
+        "spend": 37.62
+      }
+    ]
+  },
+  {
+    "id": "s_015",
+    "tier": "T5",
+    "question": "Show the running cumulative invoice revenue by month.",
+    "gold_sql": "SELECT strftime('%Y-%m', InvoiceDate) AS month,        SUM(Total) AS monthly_total,        SUM(SUM(Total)) OVER (ORDER BY strftime('%Y-%m', InvoiceDate)) AS cumulative_total FROM Invoice GROUP BY month ORDER BY month;",
+    "expected_result": [
+      {
+        "month": "2021-01",
+        "monthly_total": 35.64,
+        "cumulative_total": 35.64
+      },
+      {
+        "month": "2021-02",
+        "monthly_total": 37.62,
+        "cumulative_total": 73.25999999999999
+      },
+      {
+        "month": "2021-03",
+        "monthly_total": 37.62,
+        "cumulative_total": 110.88
+      },
+      {
+        "month": "2021-04",
+        "monthly_total": 37.62,
+        "cumulative_total": 148.5
+      },
+      {
+        "month": "2021-05",
+        "monthly_total": 37.62,
+        "cumulative_total": 186.12
+      },
+      {
+        "month": "2021-06",
+        "monthly_total": 37.62,
+        "cumulative_total": 223.73999999999998
+      },
+      {
+        "month": "2021-07",
+        "monthly_total": 37.62,
+        "cumulative_total": 261.36
+      },
+      {
+        "month": "2021-08",
+        "monthly_total": 37.62,
+        "cumulative_total": 298.97999999999996
+      },
+      {
+        "month": "2021-09",
+        "monthly_total": 37.62,
+        "cumulative_total": 336.59999999999997
+      },
+      {
+        "month": "2021-10",
+        "monthly_total": 37.62,
+        "cumulative_total": 374.21999999999997
+      },
+      {
+        "month": "2021-11",
+        "monthly_total": 37.62,
+        "cumulative_total": 411.84
+      },
+      {
+        "month": "2021-12",
+        "monthly_total": 37.62,
+        "cumulative_total": 449.46
+      },
+      {
+        "month": "2022-01",
+        "monthly_total": 52.62,
+        "cumulative_total": 502.08
+      },
+      {
+        "month": "2022-02",
+        "monthly_total": 46.62,
+        "cumulative_total": 548.6999999999999
+      },
+      {
+        "month": "2022-03",
+        "monthly_total": 44.62,
+        "cumulative_total": 593.3199999999999
+      },
+      {
+        "month": "2022-04",
+        "monthly_total": 37.62,
+        "cumulative_total": 630.9399999999999
+      },
+      {
+        "month": "2022-05",
+        "monthly_total": 37.62,
+        "cumulative_total": 668.56
+      },
+      {
+        "month": "2022-06",
+        "monthly_total": 37.62,
+        "cumulative_total": 706.18
+      },
+      {
+        "month": "2022-07",
+        "monthly_total": 37.62,
+        "cumulative_total": 743.8
+      },
+      {
+        "month": "2022-08",
+        "monthly_total": 37.62,
+        "cumulative_total": 781.42
+      },
+      {
+        "month": "2022-09",
+        "monthly_total": 36.63,
+        "cumulative_total": 818.05
+      },
+      {
+        "month": "2022-10",
+        "monthly_total": 37.62,
+        "cumulative_total": 855.67
+      },
+      {
+        "month": "2022-11",
+        "monthly_total": 37.62,
+        "cumulative_total": 893.29
+      },
+      {
+        "month": "2022-12",
+        "monthly_total": 37.62,
+        "cumulative_total": 930.91
+      },
+      {
+        "month": "2023-01",
+        "monthly_total": 37.62,
+        "cumulative_total": 968.53
+      },
+      {
+        "month": "2023-02",
+        "monthly_total": 37.62,
+        "cumulative_total": 1006.15
+      },
+      {
+        "month": "2023-03",
+        "monthly_total": 37.62,
+        "cumulative_total": 1043.77
+      },
+      {
+        "month": "2023-04",
+        "monthly_total": 51.62,
+        "cumulative_total": 1095.3899999999999
+      },
+      {
+        "month": "2023-05",
+        "monthly_total": 42.62,
+        "cumulative_total": 1138.01
+      },
+      {
+        "month": "2023-06",
+        "monthly_total": 50.62,
+        "cumulative_total": 1188.6299999999999
+      },
+      {
+        "month": "2023-07",
+        "monthly_total": 37.62,
+        "cumulative_total": 1226.25
+      },
+      {
+        "month": "2023-08",
+        "monthly_total": 37.62,
+        "cumulative_total": 1263.87
+      },
+      {
+        "month": "2023-09",
+        "monthly_total": 37.62,
+        "cumulative_total": 1301.49
+      },
+      {
+        "month": "2023-10",
+        "monthly_total": 37.62,
+        "cumulative_total": 1339.11
+      },
+      {
+        "month": "2023-11",
+        "monthly_total": 23.76,
+        "cumulative_total": 1362.87
+      },
+      {
+        "month": "2023-12",
+        "monthly_total": 37.62,
+        "cumulative_total": 1400.49
+      },
+      {
+        "month": "2024-01",
+        "monthly_total": 37.62,
+        "cumulative_total": 1438.11
+      },
+      {
+        "month": "2024-02",
+        "monthly_total": 37.62,
+        "cumulative_total": 1475.73
+      },
+      {
+        "month": "2024-03",
+        "monthly_total": 37.62,
+        "cumulative_total": 1513.35
+      },
+      {
+        "month": "2024-04",
+        "monthly_total": 37.62,
+        "cumulative_total": 1550.9699999999998
+      },
+      {
+        "month": "2024-05",
+        "monthly_total": 37.62,
+        "cumulative_total": 1588.59
+      },
+      {
+        "month": "2024-06",
+        "monthly_total": 37.62,
+        "cumulative_total": 1626.2099999999998
+      },
+      {
+        "month": "2024-07",
+        "monthly_total": 39.62,
+        "cumulative_total": 1665.83
+      },
+      {
+        "month": "2024-08",
+        "monthly_total": 47.62,
+        "cumulative_total": 1713.4499999999998
+      },
+      {
+        "month": "2024-09",
+        "monthly_total": 46.71,
+        "cumulative_total": 1760.1599999999999
+      },
+      {
+        "month": "2024-10",
+        "monthly_total": 42.62,
+        "cumulative_total": 1802.78
+      },
+      {
+        "month": "2024-11",
+        "monthly_total": 37.62,
+        "cumulative_total": 1840.3999999999999
+      },
+      {
+        "month": "2024-12",
+        "monthly_total": 37.62,
+        "cumulative_total": 1878.02
+      },
+      {
+        "month": "2025-01",
+        "monthly_total": 37.62,
+        "cumulative_total": 1915.6399999999999
+      },
+      {
+        "month": "2025-02",
+        "monthly_total": 27.72,
+        "cumulative_total": 1943.36
+      },
+      {
+        "month": "2025-03",
+        "monthly_total": 37.62,
+        "cumulative_total": 1980.9799999999998
+      },
+      {
+        "month": "2025-04",
+        "monthly_total": 33.66,
+        "cumulative_total": 2014.6399999999999
+      },
+      {
+        "month": "2025-05",
+        "monthly_total": 37.62,
+        "cumulative_total": 2052.2599999999998
+      },
+      {
+        "month": "2025-06",
+        "monthly_total": 37.62,
+        "cumulative_total": 2089.8799999999997
+      },
+      {
+        "month": "2025-07",
+        "monthly_total": 37.62,
+        "cumulative_total": 2127.5
+      },
+      {
+        "month": "2025-08",
+        "monthly_total": 37.62,
+        "cumulative_total": 2165.12
+      },
+      {
+        "month": "2025-09",
+        "monthly_total": 37.62,
+        "cumulative_total": 2202.74
+      },
+      {
+        "month": "2025-10",
+        "monthly_total": 37.62,
+        "cumulative_total": 2240.3599999999997
+      },
+      {
+        "month": "2025-11",
+        "monthly_total": 49.62,
+        "cumulative_total": 2289.98
+      },
+      {
+        "month": "2025-12",
+        "monthly_total": 38.62,
+        "cumulative_total": 2328.6
+      }
+    ]
+  }
+]

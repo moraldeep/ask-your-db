@@ -1,0 +1,6 @@
+[project]
+name = "ask-your-db"
+version = "0.1.0"
+description = "Natural-language-to-SQL agent with an interactive CLI, evaluation harness, and safety guardrails (open-source LLMs on Fireworks)"
+requires-python = ">=3.11"
+dependencies = ["openai", "ipython", "pandas", "pydantic", "python-dotenv"]

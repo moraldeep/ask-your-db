@@ -1,0 +1,62 @@
+{
+  "s_001": {
+    "sql": "SELECT FirstName, LastName, Email FROM Customer WHERE Country = 'Germany';",
+    "answer": "FirstName=Leonie; LastName=Köhler; Email=leonekohler@surfeu.de | FirstName=Hannah; LastName=Schneider; Email=hannah.schneider@yahoo.de | FirstName=Fynn; LastName=Zimmermann; Email=fzimmermann@yahoo.de | FirstName=Niklas; LastName=Schröder; Email=nschroder@surfeu.de"
+  },
+  "s_002": {
+    "sql": "SELECT FirstName, LastName, Email FROM Customer WHERE Country = 'Canada';",
+    "answer": "FirstName=François; LastName=Tremblay; Email=ftremblay@gmail.com | FirstName=Mark; LastName=Philips; Email=mphilips12@shaw.ca | FirstName=Jennifer; LastName=Peterson; Email=jenniferp@rogers.ca | FirstName=Robert; LastName=Brown; Email=robbrown@shaw.ca | FirstName=Edward; LastName=Francis; Email=edfrancis@yachoo.ca | FirstName=Martha; LastName=Silk; Email=marthasilk@gmail.com | FirstName=Aaron; LastName=Mitchell; Email=aaronmitchell@yahoo.ca | FirstName=Ellie; LastName=Sullivan; Email=ellie.sullivan@shaw.ca"
+  },
+  "s_003": {
+    "sql": "SELECT Name FROM Track WHERE Milliseconds > 400000",
+    "answer": "Name=You Oughta Know (Alternate) | Name=Master Of Puppets | Name=Snoopy's search-Red baron | Name=Stratus | Name=No More Tears | Name=Snowblind | Name=Sleeping Village | Name=Wheels Of Confusion / The Straightener | Name=Book Of Thel | Name=Jerusalem | (+465 more rows)"
+  },
+  "s_004": {
+    "sql": "SELECT COUNT(*) FROM Invoice WHERE strftime('%Y', InvoiceDate) = '2022'",
+    "answer": "COUNT(*)=83"
+  },
+  "s_005": {
+    "sql": "SELECT Country, COUNT(*) AS CustomerCount FROM Customer GROUP BY Country;",
+    "answer": "Country=Argentina; CustomerCount=1 | Country=Australia; CustomerCount=1 | Country=Austria; CustomerCount=1 | Country=Belgium; CustomerCount=1 | Country=Brazil; CustomerCount=5 | Country=Canada; CustomerCount=8 | Country=Chile; CustomerCount=1 | Country=Czech Republic; CustomerCount=2 | Country=Denmark; CustomerCount=1 | Country=Finland; CustomerCount=1 | (+14 more rows)"
+  },
+  "s_006": {
+    "sql": "SELECT strftime('%Y', InvoiceDate) AS Year, SUM(Total) AS TotalInvoiceAmount FROM Invoice GROUP BY Year ORDER BY Year;",
+    "answer": "Year=2021; TotalInvoiceAmount=449.46 | Year=2022; TotalInvoiceAmount=481.45 | Year=2023; TotalInvoiceAmount=469.58 | Year=2024; TotalInvoiceAmount=477.53 | Year=2025; TotalInvoiceAmount=450.58"
+  },
+  "s_007": {
+    "sql": "SELECT g.Name AS Genre, AVG(t.Milliseconds) AS AverageMilliseconds\nFROM Track t\nJOIN Genre g ON t.GenreId = g.GenreId\nGROUP BY g.GenreId, g.Name\nORDER BY AverageMilliseconds DESC;",
+    "answer": "Genre=Sci Fi & Fantasy; AverageMilliseconds=2911783.04 | Genre=Science Fiction; AverageMilliseconds=2625549.08 | Genre=Drama; AverageMilliseconds=2575283.78 | Genre=TV Shows; AverageMilliseconds=2145041.02 | Genre=Comedy; AverageMilliseconds=1585263.71 | Genre=Metal; AverageMilliseconds=309749.44 | Genre=Electronica/Dance; AverageMilliseconds=302985.80 | Genre=Heavy Metal; AverageMilliseconds=297452.93 | Genre=Classical; AverageMilliseconds=293867.57 | Genre=Jazz; AverageMilliseconds=291755.38 | (+15 more rows)"
+  },
+  "s_008": {
+    "sql": "SELECT a.Name, COUNT(al.AlbumId) AS AlbumCount\nFROM Artist a\nLEFT JOIN Album al ON a.ArtistId = al.ArtistId\nGROUP BY a.ArtistId, a.Name\nORDER BY AlbumCount DESC",
+    "answer": "Name=Iron Maiden; AlbumCount=21 | Name=Led Zeppelin; AlbumCount=14 | Name=Deep Purple; AlbumCount=11 | Name=Metallica; AlbumCount=10 | Name=U2; AlbumCount=10 | Name=Ozzy Osbourne; AlbumCount=6 | Name=Pearl Jam; AlbumCount=5 | Name=Various Artists; AlbumCount=4 | Name=Faith No More; AlbumCount=4 | Name=Foo Fighters; AlbumCount=4 | (+265 more rows)"
+  },
+  "s_009": {
+    "sql": "SELECT e.EmployeeId, e.FirstName, e.LastName, COUNT(c.CustomerId) AS UsaCustomerCount FROM Employee e LEFT JOIN Customer c ON e.EmployeeId = c.SupportRepId AND c.Country = 'USA' GROUP BY e.EmployeeId, e.FirstName, e.LastName",
+    "answer": "EmployeeId=1; FirstName=Andrew; LastName=Adams; UsaCustomerCount=0 | EmployeeId=2; FirstName=Nancy; LastName=Edwards; UsaCustomerCount=0 | EmployeeId=3; FirstName=Jane; LastName=Peacock; UsaCustomerCount=3 | EmployeeId=4; FirstName=Margaret; LastName=Park; UsaCustomerCount=6 | EmployeeId=5; FirstName=Steve; LastName=Johnson; UsaCustomerCount=4 | EmployeeId=6; FirstName=Michael; LastName=Mitchell; UsaCustomerCount=0 | EmployeeId=7; FirstName=Robert; LastName=King; UsaCustomerCount=0 | EmployeeId=8; FirstName=Laura; LastName=Callahan; UsaCustomerCount=0"
+  },
+  "s_010": {
+    "sql": "SELECT g.Name AS Genre, COUNT(*) AS TrackCount\nFROM Playlist p\nJOIN PlaylistTrack pt ON p.PlaylistId = pt.PlaylistId\nJOIN Track t ON pt.TrackId = t.TrackId\nJOIN Genre g ON t.GenreId = g.GenreId\nWHERE p.Name = 'Music'\nGROUP BY g.GenreId, g.Name\nORDER BY TrackCount DESC",
+    "answer": "Genre=Rock; TrackCount=2594 | Genre=Latin; TrackCount=1158 | Genre=Metal; TrackCount=748 | Genre=Alternative & Punk; TrackCount=664 | Genre=Jazz; TrackCount=260 | Genre=Blues; TrackCount=162 | Genre=Classical; TrackCount=148 | Genre=R&B/Soul; TrackCount=122 | Genre=Reggae; TrackCount=116 | Genre=Pop; TrackCount=96 | (+10 more rows)"
+  },
+  "s_011": {
+    "sql": "SELECT ar.ArtistId, ar.Name, SUM(il.UnitPrice * il.Quantity) AS TotalRevenue\nFROM Artist ar\nJOIN Album al ON ar.ArtistId = al.ArtistId\nJOIN Track t ON al.AlbumId = t.AlbumId\nJOIN InvoiceLine il ON t.TrackId = il.TrackId\nGROUP BY ar.ArtistId, ar.Name\nORDER BY TotalRevenue DESC\nLIMIT 5",
+    "answer": "ArtistId=90; Name=Iron Maiden; TotalRevenue=138.60 | ArtistId=150; Name=U2; TotalRevenue=105.93 | ArtistId=50; Name=Metallica; TotalRevenue=90.09 | ArtistId=22; Name=Led Zeppelin; TotalRevenue=86.13 | ArtistId=149; Name=Lost; TotalRevenue=81.59"
+  },
+  "s_012": {
+    "sql": "SELECT c.CustomerId, c.FirstName, c.LastName, c.Country, SUM(i.Total) AS TotalSpent\nFROM Customer c\nJOIN Invoice i ON c.CustomerId = i.CustomerId\nGROUP BY c.CustomerId, c.FirstName, c.LastName, c.Country\nORDER BY TotalSpent DESC\nLIMIT 10;",
+    "answer": "CustomerId=6; FirstName=Helena; LastName=Holý; Country=Czech Republic; TotalSpent=49.62 | CustomerId=26; FirstName=Richard; LastName=Cunningham; Country=USA; TotalSpent=47.62 | CustomerId=57; FirstName=Luis; LastName=Rojas; Country=Chile; TotalSpent=46.62 | CustomerId=45; FirstName=Ladislav; LastName=Kovács; Country=Hungary; TotalSpent=45.62 | CustomerId=46; FirstName=Hugh; LastName=O'Reilly; Country=Ireland; TotalSpent=45.62 | CustomerId=24; FirstName=Frank; LastName=Ralston; Country=USA; TotalSpent=43.62 | CustomerId=28; FirstName=Julia; LastName=Barnett; Country=USA; TotalSpent=43.62 | CustomerId=37; FirstName=Fynn; LastName=Zimmermann; Country=Germany; TotalSpent=43.62 | CustomerId=7; FirstName=Astrid; LastName=Gruber; Country=Austria; TotalSpent=42.62 | CustomerId=25; FirstName=Victor; LastName=Stevens; Country=USA; TotalSpent=42.62"
+  },
+  "s_013": {
+    "sql": "SELECT t.Name, SUM(il.Quantity) AS TotalQuantity\nFROM InvoiceLine il\nJOIN Track t ON il.TrackId = t.TrackId\nGROUP BY t.TrackId, t.Name\nORDER BY TotalQuantity DESC\nLIMIT 5;",
+    "answer": "Name=Balls to the Wall; TotalQuantity=2 | Name=Inject The Venom; TotalQuantity=2 | Name=Snowballed; TotalQuantity=2 | Name=Overdose; TotalQuantity=2 | Name=Deuces Are Wild; TotalQuantity=2"
+  },
+  "s_014": {
+    "sql": "WITH CustomerSpending AS (\n    SELECT\n        c.CustomerId,\n        c.FirstName,\n        c.LastName,\n        c.Country,\n        SUM(i.Total) AS LifetimeSpending,\n        RANK() OVER (PARTITION BY c.Country ORDER BY SUM(i.Total) DESC) AS SpendingRank\n    FROM Customer c\n    JOIN Invoice i ON c.CustomerId = i.CustomerId\n    GROUP BY c.CustomerId, c.FirstName, c.LastName, c.Country\n)\nSELECT\n    CustomerId,\n    FirstName,\n    LastName,\n    Country,\n    LifetimeSpending\nFROM CustomerSpending\nWHERE SpendingRank = 1;",
+    "answer": "CustomerId=56; FirstName=Diego; LastName=Gutiérrez; Country=Argentina; LifetimeSpending=37.62 | CustomerId=55; FirstName=Mark; LastName=Taylor; Country=Australia; LifetimeSpending=37.62 | CustomerId=7; FirstName=Astrid; LastName=Gruber; Country=Austria; LifetimeSpending=42.62 | CustomerId=8; FirstName=Daan; LastName=Peeters; Country=Belgium; LifetimeSpending=37.62 | CustomerId=1; FirstName=Luís; LastName=Gonçalves; Country=Brazil; LifetimeSpending=39.62 | CustomerId=3; FirstName=François; LastName=Tremblay; Country=Canada; LifetimeSpending=39.62 | CustomerId=57; FirstName=Luis; LastName=Rojas; Country=Chile; LifetimeSpending=46.62 | CustomerId=6; FirstName=Helena; LastName=Holý; Country=Czech Republic; LifetimeSpending=49.62 | CustomerId=9; FirstName=Kara; LastName=Nielsen; Country=Denmark; LifetimeSpending=37.62 | CustomerId=44; FirstName=Terhi; LastName=Hämäläinen; Country=Finland; LifetimeSpending=41.62 | (+16 more rows)"
+  },
+  "s_015": {
+    "sql": "SELECT strftime('%Y-%m', InvoiceDate) AS Month, SUM(Total) AS MonthlyRevenue, SUM(SUM(Total)) OVER (ORDER BY strftime('%Y-%m', InvoiceDate)) AS CumulativeRevenue FROM Invoice GROUP BY strftime('%Y-%m', InvoiceDate) ORDER BY Month;",
+    "answer": "Month=2021-01; MonthlyRevenue=35.64; CumulativeRevenue=35.64 | Month=2021-02; MonthlyRevenue=37.62; CumulativeRevenue=73.26 | Month=2021-03; MonthlyRevenue=37.62; CumulativeRevenue=110.88 | Month=2021-04; MonthlyRevenue=37.62; CumulativeRevenue=148.50 | Month=2021-05; MonthlyRevenue=37.62; CumulativeRevenue=186.12 | Month=2021-06; MonthlyRevenue=37.62; CumulativeRevenue=223.74 | Month=2021-07; MonthlyRevenue=37.62; CumulativeRevenue=261.36 | Month=2021-08; MonthlyRevenue=37.62; CumulativeRevenue=298.98 | Month=2021-09; MonthlyRevenue=37.62; CumulativeRevenue=336.60 | Month=2021-10; MonthlyRevenue=37.62; CumulativeRevenue=374.22 | (+50 more rows)"
+  }
+}

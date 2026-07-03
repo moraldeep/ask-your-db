@@ -1,0 +1,42 @@
+{
+  "q_001": {
+    "sql": "SELECT g.Name, SUM(il.UnitPrice * il.Quantity) AS TotalSales\nFROM Genre g\nJOIN Track t ON g.GenreId = t.GenreId\nJOIN InvoiceLine il ON t.TrackId = il.TrackId\nGROUP BY g.GenreId, g.Name\nORDER BY TotalSales DESC\nLIMIT 5;",
+    "answer": "Name=Rock; TotalSales=826.65 | Name=Latin; TotalSales=382.14 | Name=Metal; TotalSales=261.36 | Name=Alternative & Punk; TotalSales=241.56 | Name=TV Shows; TotalSales=93.53"
+  },
+  "q_002": {
+    "sql": "SELECT a.AlbumId, a.Title FROM Album a JOIN Artist ar ON a.ArtistId = ar.ArtistId WHERE ar.Name = 'AC/DC';",
+    "answer": "AlbumId=1; Title=For Those About To Rock We Salute You | AlbumId=4; Title=Let There Be Rock"
+  },
+  "q_003": {
+    "sql": "SELECT FirstName, LastName, Email FROM Customer WHERE Country = 'Brazil';",
+    "answer": "FirstName=Luís; LastName=Gonçalves; Email=luisg@embraer.com.br | FirstName=Eduardo; LastName=Martins; Email=eduardo@woodstock.com.br | FirstName=Alexandre; LastName=Rocha; Email=alero@uol.com.br | FirstName=Roberto; LastName=Almeida; Email=roberto.almeida@riotur.gov.br | FirstName=Fernanda; LastName=Ramos; Email=fernadaramos4@uol.com.br"
+  },
+  "q_004": {
+    "sql": "SELECT m.Name, COUNT(t.TrackId) AS NumberOfTracks\nFROM MediaType m\nINNER JOIN Track t ON m.MediaTypeId = t.MediaTypeId\nGROUP BY m.MediaTypeId, m.Name\nORDER BY NumberOfTracks DESC\nLIMIT 1;",
+    "answer": "Name=MPEG audio file; NumberOfTracks=3034"
+  },
+  "q_005": {
+    "sql": "SELECT e.FirstName, e.LastName, COUNT(c.CustomerId) AS CustomerCount\nFROM Employee e\nJOIN Customer c ON e.EmployeeId = c.SupportRepId\nGROUP BY e.EmployeeId, e.FirstName, e.LastName\nORDER BY CustomerCount DESC\nLIMIT 1;",
+    "answer": "FirstName=Jane; LastName=Peacock; CustomerCount=21"
+  },
+  "q_006": {
+    "sql": "SELECT p.Name, COUNT(pt.TrackId) AS TrackCount\nFROM Playlist p\nLEFT JOIN PlaylistTrack pt ON p.PlaylistId = pt.PlaylistId\nGROUP BY p.PlaylistId, p.Name;",
+    "answer": "Name=Music; TrackCount=3290 | Name=Movies; TrackCount=0 | Name=TV Shows; TrackCount=213 | Name=Audiobooks; TrackCount=0 | Name=90’s Music; TrackCount=1477 | Name=Audiobooks; TrackCount=0 | Name=Movies; TrackCount=0 | Name=Music; TrackCount=3290 | Name=Music Videos; TrackCount=1 | Name=TV Shows; TrackCount=213 | (+8 more rows)"
+  },
+  "q_007": {
+    "sql": "SELECT SUM(Total) AS TotalRevenue2021 FROM Invoice WHERE strftime('%Y', InvoiceDate) = '2021';",
+    "answer": "TotalRevenue2021=449.46"
+  },
+  "q_008": {
+    "sql": "SELECT BillingCountry, AVG(Total) AS AverageTotal FROM Invoice GROUP BY BillingCountry ORDER BY AverageTotal DESC;",
+    "answer": "BillingCountry=Chile; AverageTotal=6.66 | BillingCountry=Ireland; AverageTotal=6.52 | BillingCountry=Hungary; AverageTotal=6.52 | BillingCountry=Czech Republic; AverageTotal=6.45 | BillingCountry=Austria; AverageTotal=6.09 | BillingCountry=Finland; AverageTotal=5.95 | BillingCountry=Netherlands; AverageTotal=5.80 | BillingCountry=India; AverageTotal=5.79 | BillingCountry=USA; AverageTotal=5.75 | BillingCountry=Norway; AverageTotal=5.66 | (+14 more rows)"
+  },
+  "q_009": {
+    "sql": "SELECT c.CustomerId, c.FirstName, c.LastName, SUM(i.Total) AS TotalSpending, RANK() OVER (ORDER BY SUM(i.Total) DESC) AS SpendingRank FROM Customer c JOIN Invoice i ON c.CustomerId = i.CustomerId GROUP BY c.CustomerId, c.FirstName, c.LastName ORDER BY TotalSpending DESC LIMIT 5;",
+    "answer": "CustomerId=6; FirstName=Helena; LastName=Holý; TotalSpending=49.62; SpendingRank=1 | CustomerId=26; FirstName=Richard; LastName=Cunningham; TotalSpending=47.62; SpendingRank=2 | CustomerId=57; FirstName=Luis; LastName=Rojas; TotalSpending=46.62; SpendingRank=3 | CustomerId=45; FirstName=Ladislav; LastName=Kovács; TotalSpending=45.62; SpendingRank=4 | CustomerId=46; FirstName=Hugh; LastName=O'Reilly; TotalSpending=45.62; SpendingRank=4"
+  },
+  "q_010": {
+    "sql": "SELECT a.Name, COUNT(DISTINCT t.GenreId) AS DistinctGenreCount\nFROM Artist a\nJOIN Album al ON a.ArtistId = al.ArtistId\nJOIN Track t ON al.AlbumId = t.AlbumId\nGROUP BY a.ArtistId, a.Name\nHAVING COUNT(DISTINCT t.GenreId) > 3",
+    "answer": "Name=Iron Maiden; DistinctGenreCount=4"
+  }
+}

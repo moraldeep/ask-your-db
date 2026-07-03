@@ -1,0 +1,53 @@
+﻿[
+  {
+    "label": "AGENT \u2014 gpt-oss-120b",
+    "n_samples": 30,
+    "execution_ok_rate": 1.0,
+    "latency_p50_s": 1.8305028000031598,
+    "latency_p95_s": 15.444552300003124,
+    "latency_mean_s": 3.4095601199980594,
+    "avg_prompt_tokens": 2465.8,
+    "avg_completion_tokens": 223.66666666666666,
+    "pricing": {
+      "input_per_m": 0.9,
+      "output_per_m": 0.9,
+      "source": "open-source ~32B serverless pricing (blended)"
+    },
+    "cost_per_query_usd": 0.0024205200000000002,
+    "monthly_cost_usd_at_customer_scale": 2178.468
+  },
+  {
+    "label": "BASELINE-NAIVE \u2014 gpt-oss-120b (open-source)",
+    "n_samples": 30,
+    "execution_ok_rate": 0.1,
+    "latency_p50_s": 3.979385499987984,
+    "latency_p95_s": 16.876368800003547,
+    "latency_mean_s": 5.2161310266664564,
+    "avg_prompt_tokens": 92.8,
+    "avg_completion_tokens": 515.5,
+    "pricing": {
+      "input_per_m": 0.9,
+      "output_per_m": 0.9,
+      "source": "open-source ~32B serverless pricing (blended)"
+    },
+    "cost_per_query_usd": 0.00054747,
+    "monthly_cost_usd_at_customer_scale": 492.72299999999996
+  },
+  {
+    "label": "PROJECTED \u2014 agent token usage @ GPT-5.4 stand-in pricing",
+    "n_samples": 30,
+    "execution_ok_rate": 1.0,
+    "latency_p50_s": 1.8305028000031598,
+    "latency_p95_s": 15.444552300003124,
+    "latency_mean_s": 3.4095601199980594,
+    "avg_prompt_tokens": 2465.8,
+    "avg_completion_tokens": 223.66666666666666,
+    "pricing": {
+      "input_per_m": 2.5,
+      "output_per_m": 10.0,
+      "source": "stand-in: GPT-4o public pricing (customer should substitute real GPT-5.4 numbers)"
+    },
+    "cost_per_query_usd": 0.008401166666666668,
+    "monthly_cost_usd_at_customer_scale": 7561.050000000001
+  }
+]
